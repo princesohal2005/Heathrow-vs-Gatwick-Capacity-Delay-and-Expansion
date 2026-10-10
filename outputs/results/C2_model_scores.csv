@@ -1,0 +1,4 @@
+model,MAE_mean,MAE_sd,R2_mean,R2_sd
+HistGradientBoosting,0.515,0.092,-0.085,0.089
+Linear regression,0.484,0.085,0.045,0.064
+Mean of target (no model),0.527,,0.0,

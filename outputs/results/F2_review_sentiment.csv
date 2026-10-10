@@ -1,0 +1,3 @@
+airport,name,reviews,mean_compound,pct_negative,mean_overall_rating,ratings_available,pct_recommended
+EGKK,Gatwick,252,0.064,47.222,4.53,219,35.317
+EGLL,Heathrow,520,0.173,38.462,4.853,429,30.769

@@ -1,0 +1,11 @@
+# raw data (download separately, see README)
+opensky/
+caa/
+eurocontrol/
+aircraft_data/
+weather/
+clean/
+outputs/tables/
+outputs/tmp_load/
+.ipynb_checkpoints/
+.DS_Store

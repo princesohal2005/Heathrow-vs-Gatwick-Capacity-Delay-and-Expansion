@@ -1,0 +1,6 @@
+feature,PC1,PC2
+avg_daily_departures,0.535,-0.217
+peak_ratio,-0.339,-0.365
+avg_delay_per_dep,0.304,0.828
+long_haul_share_pct,0.491,-0.231
+weekly_destinations,0.515,-0.283

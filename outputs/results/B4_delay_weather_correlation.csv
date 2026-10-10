@@ -1,0 +1,4 @@
+variable,pearson_r,p_value,n_months
+rain_mm,-0.347,0.326,10
+sun_hours,0.059,0.872,10
+tmax_c,0.126,0.729,10

@@ -1,0 +1,3 @@
+airport,airport_days,avg_utilisation,avg_delay_per_dep
+EGKK,365,0.744,0.849
+EGLL,365,0.882,1.367

@@ -1,0 +1,7 @@
+airport,period,direction,flights_matched,flights_cancelled,avg_delay_min,on_time_pct,cancel_pct
+EGKK,Mar-Dec 2022,Arrivals,93819,1630,26.06,60.38,1.71
+EGKK,Mar-Dec 2022,All,187707,3081,26.9,57.03,1.61
+EGKK,Mar-Dec 2022,Departures,93888,1451,27.75,53.67,1.52
+EGLL,Mar-Dec 2022,Arrivals,163800,2773,18.91,67.97,1.66
+EGLL,Mar-Dec 2022,All,327450,5247,21.01,62.15,1.58
+EGLL,Mar-Dec 2022,Departures,163650,2474,23.11,56.32,1.49

@@ -1,0 +1,11 @@
+model,fold,test_airports,test_rows,MAE,R2
+Linear regression,1,21,7546,0.5995,0.0637
+HistGradientBoosting,1,21,7546,0.6609,-0.1037
+Linear regression,2,21,6514,0.4527,-0.0122
+HistGradientBoosting,2,21,6514,0.4306,-0.0564
+Linear regression,3,21,7279,0.4599,0.0026
+HistGradientBoosting,3,21,7279,0.5175,-0.213
+Linear regression,4,21,7542,0.5302,0.0247
+HistGradientBoosting,4,21,7542,0.524,0.0345
+Linear regression,5,20,6770,0.3765,0.147
+HistGradientBoosting,5,20,6770,0.4408,-0.0876

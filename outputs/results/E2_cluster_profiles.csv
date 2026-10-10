@@ -1,0 +1,5 @@
+cluster,cluster_name,avg_daily_departures,peak_ratio,avg_delay_per_dep,long_haul_share_pct,weekly_destinations,members,examples
+0,Regional & leisure airports,87.88,1.31,0.43,0.77,58.06,51,"LFMN, GCLP, EDDH, LROP, LIML"
+1,Saturated global hubs,539.21,1.1,0.98,15.72,199.0,6,"LTFM, EHAM, LFPG, EDDF, EGLL"
+2,Large secondary & point-to-point airports,226.96,1.21,0.61,4.59,122.25,32,"LEBL, EDDM, LEPA, EGKK, LIRF"
+3,ATC-delay hotspots,271.81,1.09,3.41,4.88,97.0,2,"LPPT, LTFJ"

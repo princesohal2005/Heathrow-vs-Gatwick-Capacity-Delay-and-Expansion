@@ -1,0 +1,7 @@
+airport,name,atc_delay_min,departures,atc_delay_per_departure_min
+EHAM,Amsterdam,215251.0,137030.0,1.57
+EGLL,Heathrow,75585.0,50044.0,1.51
+EGKK,Gatwick,82029.0,80175.0,1.02
+LFPG,Paris CDG,128961.0,134461.0,0.96
+LEMD,Madrid,65529.0,102371.0,0.64
+EDDF,Frankfurt,61667.0,111996.0,0.55

@@ -1,0 +1,7 @@
+airport,name,runways,total_movements,avg_daily_movements,movements_per_runway_per_day,weekly_destinations,opensky_departures,pct_long_haul,pct_widebody,long_haul_departures,widebody_departures,known_type_departures
+EGKK,Gatwick,1,201704.0,659.2,659.2,149,75987,5.5,4.2,4196.0,2899.0,68298.0
+EGLL,Heathrow,2,337544.0,1103.1,551.6,197,143508,30.5,33.6,43812.0,44031.0,130928.0
+LFPG,Paris CDG,4,360242.0,1177.3,294.3,206,142694,15.5,19.0,22154.0,24727.0,130152.0
+EDDF,Frankfurt,4,335074.0,1095.0,273.8,222,132937,16.1,18.7,21399.0,24028.0,128308.0
+LEMD,Madrid,4,305594.0,998.7,249.7,171,108077,11.1,14.0,12034.0,14321.0,102192.0
+EHAM,Amsterdam,6,363580.0,1188.2,198.0,244,150064,11.9,13.4,17789.0,18449.0,138025.0

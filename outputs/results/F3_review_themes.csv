@@ -1,0 +1,15 @@
+airport,theme,reviews_mentioning,pct_of_reviews,mean_compound_when_mentioned,mean_compound_when_not
+EGLL,queues,294,56.5,0.14,0.217
+EGLL,security,255,49.0,0.312,0.04
+EGLL,delays,74,14.2,-0.019,0.205
+EGLL,staff,221,42.5,0.104,0.224
+EGLL,crowding,85,16.3,0.24,0.16
+EGLL,walking/distance,131,25.2,0.059,0.212
+EGLL,cleanliness,82,15.8,0.514,0.11
+EGKK,queues,163,64.7,-0.0,0.181
+EGKK,security,107,42.5,0.416,-0.196
+EGKK,delays,54,21.4,-0.135,0.118
+EGKK,staff,101,40.1,0.045,0.076
+EGKK,crowding,30,11.9,0.301,0.032
+EGKK,walking/distance,64,25.4,0.248,0.001
+EGKK,cleanliness,42,16.7,0.282,0.02

@@ -1,0 +1,19 @@
+growth,year,case,scenario_utilisation_pct,model_utilisation_raw,model_utilisation_used,capped,size_used,expected_atc_delay_min_per_dep
+1.5%,2035,without third runway,114.3,1.272,1.053,True,605.0,1.357
+1.5%,2035,with third runway,72.6,0.808,0.808,False,605.0,1.243
+1.5%,2040,without third runway,123.1,1.371,1.053,True,605.0,1.357
+1.5%,2040,with third runway,78.2,0.87,0.87,False,605.0,1.272
+1.5%,2045,without third runway,132.6,1.476,1.053,True,605.0,1.357
+1.5%,2045,with third runway,84.2,0.937,0.937,False,605.0,1.303
+2.5%,2035,without third runway,124.8,1.39,1.053,True,605.0,1.357
+2.5%,2035,with third runway,79.3,0.882,0.882,False,605.0,1.278
+2.5%,2040,without third runway,141.2,1.572,1.053,True,605.0,1.357
+2.5%,2040,with third runway,89.7,0.998,0.998,False,605.0,1.332
+2.5%,2045,without third runway,159.8,1.779,1.053,True,605.0,1.357
+2.5%,2045,with third runway,101.5,1.129,1.053,True,605.0,1.357
+3.5%,2035,without third runway,136.2,1.516,1.053,True,605.0,1.357
+3.5%,2035,with third runway,86.5,0.963,0.963,False,605.0,1.315
+3.5%,2040,without third runway,161.8,1.801,1.053,True,605.0,1.357
+3.5%,2040,with third runway,102.7,1.144,1.053,True,605.0,1.357
+3.5%,2045,without third runway,192.2,2.139,1.053,True,605.0,1.357
+3.5%,2045,with third runway,122.0,1.358,1.053,True,605.0,1.357
