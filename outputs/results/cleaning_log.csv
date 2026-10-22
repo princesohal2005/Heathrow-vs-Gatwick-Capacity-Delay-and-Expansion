@@ -1,0 +1,246 @@
+source_table,source_month,rule,rows_affected
+raw_opensky,202203,1 missing origin/destination/icao24,171604
+raw_opensky,202203,2 origin equals destination,46226
+raw_opensky,202203,4 duration <5 min or >20 h (or bad timestamp),144
+raw_opensky,202203,1 missing origin/destination/icao24,170808
+raw_opensky,202203,2 origin equals destination,43053
+raw_opensky,202203,4 duration <5 min or >20 h (or bad timestamp),106
+raw_opensky,202203,1 missing origin/destination/icao24,171797
+raw_opensky,202203,2 origin equals destination,45309
+raw_opensky,202203,4 duration <5 min or >20 h (or bad timestamp),130
+raw_opensky,202203,1 missing origin/destination/icao24,171666
+raw_opensky,202203,2 origin equals destination,44306
+raw_opensky,202203,4 duration <5 min or >20 h (or bad timestamp),125
+raw_opensky,202203,1 missing origin/destination/icao24,165121
+raw_opensky,202203,2 origin equals destination,45384
+raw_opensky,202203,4 duration <5 min or >20 h (or bad timestamp),87
+raw_opensky,202203,1 missing origin/destination/icao24,98541
+raw_opensky,202203,2 origin equals destination,21978
+raw_opensky,202203,4 duration <5 min or >20 h (or bad timestamp),34
+raw_opensky,202203,1 invalid icao24,0
+raw_opensky,202203,5 duplicate flight,0
+raw_opensky,202203,raw rows,2773322
+raw_opensky,202203,clean rows kept,1576903
+raw_opensky,202204,1 missing origin/destination/icao24,174551
+raw_opensky,202204,2 origin equals destination,40878
+raw_opensky,202204,4 duration <5 min or >20 h (or bad timestamp),137
+raw_opensky,202204,1 missing origin/destination/icao24,173323
+raw_opensky,202204,2 origin equals destination,39882
+raw_opensky,202204,4 duration <5 min or >20 h (or bad timestamp),86
+raw_opensky,202204,1 missing origin/destination/icao24,168133
+raw_opensky,202204,2 origin equals destination,45039
+raw_opensky,202204,4 duration <5 min or >20 h (or bad timestamp),131
+raw_opensky,202204,1 missing origin/destination/icao24,170911
+raw_opensky,202204,2 origin equals destination,41744
+raw_opensky,202204,4 duration <5 min or >20 h (or bad timestamp),124
+raw_opensky,202204,1 missing origin/destination/icao24,165717
+raw_opensky,202204,2 origin equals destination,44547
+raw_opensky,202204,4 duration <5 min or >20 h (or bad timestamp),93
+raw_opensky,202204,1 missing origin/destination/icao24,108377
+raw_opensky,202204,2 origin equals destination,31032
+raw_opensky,202204,4 duration <5 min or >20 h (or bad timestamp),54
+raw_opensky,202204,1 invalid icao24,0
+raw_opensky,202204,5 duplicate flight,274
+raw_opensky,202204,raw rows,2829122
+raw_opensky,202204,clean rows kept,1624089
+raw_opensky,202205,1 missing origin/destination/icao24,169488
+raw_opensky,202205,2 origin equals destination,41544
+raw_opensky,202205,4 duration <5 min or >20 h (or bad timestamp),135
+raw_opensky,202205,1 missing origin/destination/icao24,173558
+raw_opensky,202205,2 origin equals destination,39301
+raw_opensky,202205,4 duration <5 min or >20 h (or bad timestamp),83
+raw_opensky,202205,1 missing origin/destination/icao24,163282
+raw_opensky,202205,2 origin equals destination,45445
+raw_opensky,202205,4 duration <5 min or >20 h (or bad timestamp),117
+raw_opensky,202205,1 missing origin/destination/icao24,163596
+raw_opensky,202205,2 origin equals destination,44162
+raw_opensky,202205,4 duration <5 min or >20 h (or bad timestamp),110
+raw_opensky,202205,1 missing origin/destination/icao24,166719
+raw_opensky,202205,2 origin equals destination,44934
+raw_opensky,202205,4 duration <5 min or >20 h (or bad timestamp),123
+raw_opensky,202205,1 missing origin/destination/icao24,170915
+raw_opensky,202205,2 origin equals destination,41132
+raw_opensky,202205,4 duration <5 min or >20 h (or bad timestamp),67
+raw_opensky,202205,1 missing origin/destination/icao24,13306
+raw_opensky,202205,2 origin equals destination,5630
+raw_opensky,202205,4 duration <5 min or >20 h (or bad timestamp),0
+raw_opensky,202205,1 invalid icao24,0
+raw_opensky,202205,5 duplicate flight,0
+raw_opensky,202205,raw rows,3044680
+raw_opensky,202205,clean rows kept,1761033
+raw_opensky,202206,1 missing origin/destination/icao24,172819
+raw_opensky,202206,2 origin equals destination,45205
+raw_opensky,202206,4 duration <5 min or >20 h (or bad timestamp),161
+raw_opensky,202206,1 missing origin/destination/icao24,173655
+raw_opensky,202206,2 origin equals destination,42979
+raw_opensky,202206,4 duration <5 min or >20 h (or bad timestamp),117
+raw_opensky,202206,1 missing origin/destination/icao24,176355
+raw_opensky,202206,2 origin equals destination,43939
+raw_opensky,202206,4 duration <5 min or >20 h (or bad timestamp),114
+raw_opensky,202206,1 missing origin/destination/icao24,173683
+raw_opensky,202206,2 origin equals destination,44617
+raw_opensky,202206,4 duration <5 min or >20 h (or bad timestamp),124
+raw_opensky,202206,1 missing origin/destination/icao24,172034
+raw_opensky,202206,2 origin equals destination,46891
+raw_opensky,202206,4 duration <5 min or >20 h (or bad timestamp),80
+raw_opensky,202206,1 missing origin/destination/icao24,178943
+raw_opensky,202206,2 origin equals destination,44495
+raw_opensky,202206,4 duration <5 min or >20 h (or bad timestamp),98
+raw_opensky,202206,1 missing origin/destination/icao24,57407
+raw_opensky,202206,2 origin equals destination,17795
+raw_opensky,202206,4 duration <5 min or >20 h (or bad timestamp),7
+raw_opensky,202206,1 invalid icao24,0
+raw_opensky,202206,5 duplicate flight,318
+raw_opensky,202206,raw rows,3174252
+raw_opensky,202206,clean rows kept,1782416
+raw_opensky,202207,1 missing origin/destination/icao24,185308
+raw_opensky,202207,2 origin equals destination,40672
+raw_opensky,202207,4 duration <5 min or >20 h (or bad timestamp),142
+raw_opensky,202207,1 missing origin/destination/icao24,187050
+raw_opensky,202207,2 origin equals destination,44691
+raw_opensky,202207,4 duration <5 min or >20 h (or bad timestamp),63
+raw_opensky,202207,1 missing origin/destination/icao24,182977
+raw_opensky,202207,2 origin equals destination,45182
+raw_opensky,202207,4 duration <5 min or >20 h (or bad timestamp),116
+raw_opensky,202207,1 missing origin/destination/icao24,181183
+raw_opensky,202207,2 origin equals destination,45223
+raw_opensky,202207,4 duration <5 min or >20 h (or bad timestamp),121
+raw_opensky,202207,1 missing origin/destination/icao24,182634
+raw_opensky,202207,2 origin equals destination,44658
+raw_opensky,202207,4 duration <5 min or >20 h (or bad timestamp),116
+raw_opensky,202207,1 missing origin/destination/icao24,182673
+raw_opensky,202207,2 origin equals destination,42790
+raw_opensky,202207,4 duration <5 min or >20 h (or bad timestamp),84
+raw_opensky,202207,1 missing origin/destination/icao24,93704
+raw_opensky,202207,2 origin equals destination,23964
+raw_opensky,202207,4 duration <5 min or >20 h (or bad timestamp),31
+raw_opensky,202207,1 invalid icao24,0
+raw_opensky,202207,5 duplicate flight,0
+raw_opensky,202207,raw rows,3267880
+raw_opensky,202207,clean rows kept,1784498
+raw_opensky,202208,1 missing origin/destination/icao24,175479
+raw_opensky,202208,2 origin equals destination,43792
+raw_opensky,202208,4 duration <5 min or >20 h (or bad timestamp),122
+raw_opensky,202208,1 missing origin/destination/icao24,182686
+raw_opensky,202208,2 origin equals destination,43355
+raw_opensky,202208,4 duration <5 min or >20 h (or bad timestamp),109
+raw_opensky,202208,1 missing origin/destination/icao24,173431
+raw_opensky,202208,2 origin equals destination,48167
+raw_opensky,202208,4 duration <5 min or >20 h (or bad timestamp),112
+raw_opensky,202208,1 missing origin/destination/icao24,179848
+raw_opensky,202208,2 origin equals destination,45768
+raw_opensky,202208,4 duration <5 min or >20 h (or bad timestamp),86
+raw_opensky,202208,1 missing origin/destination/icao24,179917
+raw_opensky,202208,2 origin equals destination,43492
+raw_opensky,202208,4 duration <5 min or >20 h (or bad timestamp),99
+raw_opensky,202208,1 missing origin/destination/icao24,172076
+raw_opensky,202208,2 origin equals destination,47682
+raw_opensky,202208,4 duration <5 min or >20 h (or bad timestamp),71
+raw_opensky,202208,1 missing origin/destination/icao24,89484
+raw_opensky,202208,2 origin equals destination,27677
+raw_opensky,202208,4 duration <5 min or >20 h (or bad timestamp),29
+raw_opensky,202208,1 invalid icao24,0
+raw_opensky,202208,5 duplicate flight,0
+raw_opensky,202208,raw rows,3270106
+raw_opensky,202208,clean rows kept,1816624
+raw_opensky,202209,1 missing origin/destination/icao24,181174
+raw_opensky,202209,2 origin equals destination,44250
+raw_opensky,202209,4 duration <5 min or >20 h (or bad timestamp),96
+raw_opensky,202209,1 missing origin/destination/icao24,175105
+raw_opensky,202209,2 origin equals destination,44284
+raw_opensky,202209,4 duration <5 min or >20 h (or bad timestamp),104
+raw_opensky,202209,1 missing origin/destination/icao24,171755
+raw_opensky,202209,2 origin equals destination,43624
+raw_opensky,202209,4 duration <5 min or >20 h (or bad timestamp),123
+raw_opensky,202209,1 missing origin/destination/icao24,166449
+raw_opensky,202209,2 origin equals destination,46291
+raw_opensky,202209,4 duration <5 min or >20 h (or bad timestamp),114
+raw_opensky,202209,1 missing origin/destination/icao24,167014
+raw_opensky,202209,2 origin equals destination,47439
+raw_opensky,202209,4 duration <5 min or >20 h (or bad timestamp),91
+raw_opensky,202209,1 missing origin/destination/icao24,170474
+raw_opensky,202209,2 origin equals destination,44743
+raw_opensky,202209,4 duration <5 min or >20 h (or bad timestamp),114
+raw_opensky,202209,1 missing origin/destination/icao24,35551
+raw_opensky,202209,2 origin equals destination,11161
+raw_opensky,202209,4 duration <5 min or >20 h (or bad timestamp),4
+raw_opensky,202209,1 invalid icao24,0
+raw_opensky,202209,5 duplicate flight,0
+raw_opensky,202209,raw rows,3115820
+raw_opensky,202209,clean rows kept,1765860
+raw_opensky,202210,1 missing origin/destination/icao24,169732
+raw_opensky,202210,2 origin equals destination,43942
+raw_opensky,202210,4 duration <5 min or >20 h (or bad timestamp),123
+raw_opensky,202210,1 missing origin/destination/icao24,164990
+raw_opensky,202210,2 origin equals destination,47745
+raw_opensky,202210,4 duration <5 min or >20 h (or bad timestamp),104
+raw_opensky,202210,1 missing origin/destination/icao24,169340
+raw_opensky,202210,2 origin equals destination,45524
+raw_opensky,202210,4 duration <5 min or >20 h (or bad timestamp),103
+raw_opensky,202210,1 missing origin/destination/icao24,166676
+raw_opensky,202210,2 origin equals destination,45952
+raw_opensky,202210,4 duration <5 min or >20 h (or bad timestamp),142
+raw_opensky,202210,1 missing origin/destination/icao24,166341
+raw_opensky,202210,2 origin equals destination,42858
+raw_opensky,202210,4 duration <5 min or >20 h (or bad timestamp),140
+raw_opensky,202210,1 missing origin/destination/icao24,162308
+raw_opensky,202210,2 origin equals destination,47727
+raw_opensky,202210,4 duration <5 min or >20 h (or bad timestamp),106
+raw_opensky,202210,1 missing origin/destination/icao24,63803
+raw_opensky,202210,2 origin equals destination,16217
+raw_opensky,202210,4 duration <5 min or >20 h (or bad timestamp),25
+raw_opensky,202210,1 invalid icao24,0
+raw_opensky,202210,5 duplicate flight,0
+raw_opensky,202210,raw rows,3186345
+raw_opensky,202210,clean rows kept,1832447
+raw_opensky,202211,1 missing origin/destination/icao24,170853
+raw_opensky,202211,2 origin equals destination,43875
+raw_opensky,202211,4 duration <5 min or >20 h (or bad timestamp),150
+raw_opensky,202211,1 missing origin/destination/icao24,175139
+raw_opensky,202211,2 origin equals destination,41265
+raw_opensky,202211,4 duration <5 min or >20 h (or bad timestamp),116
+raw_opensky,202211,1 missing origin/destination/icao24,170552
+raw_opensky,202211,2 origin equals destination,42584
+raw_opensky,202211,4 duration <5 min or >20 h (or bad timestamp),146
+raw_opensky,202211,1 missing origin/destination/icao24,170850
+raw_opensky,202211,2 origin equals destination,42908
+raw_opensky,202211,4 duration <5 min or >20 h (or bad timestamp),89
+raw_opensky,202211,1 missing origin/destination/icao24,176914
+raw_opensky,202211,2 origin equals destination,39687
+raw_opensky,202211,4 duration <5 min or >20 h (or bad timestamp),111
+raw_opensky,202211,1 missing origin/destination/icao24,120560
+raw_opensky,202211,2 origin equals destination,26875
+raw_opensky,202211,4 duration <5 min or >20 h (or bad timestamp),70
+raw_opensky,202211,1 invalid icao24,0
+raw_opensky,202211,5 duplicate flight,248
+raw_opensky,202211,raw rows,2840921
+raw_opensky,202211,clean rows kept,1617929
+raw_opensky,202212,1 missing origin/destination/icao24,179595
+raw_opensky,202212,2 origin equals destination,39169
+raw_opensky,202212,4 duration <5 min or >20 h (or bad timestamp),157
+raw_opensky,202212,1 missing origin/destination/icao24,176369
+raw_opensky,202212,2 origin equals destination,39997
+raw_opensky,202212,4 duration <5 min or >20 h (or bad timestamp),139
+raw_opensky,202212,1 missing origin/destination/icao24,183658
+raw_opensky,202212,2 origin equals destination,38317
+raw_opensky,202212,4 duration <5 min or >20 h (or bad timestamp),101
+raw_opensky,202212,1 missing origin/destination/icao24,179843
+raw_opensky,202212,2 origin equals destination,38858
+raw_opensky,202212,4 duration <5 min or >20 h (or bad timestamp),114
+raw_opensky,202212,1 missing origin/destination/icao24,194100
+raw_opensky,202212,2 origin equals destination,30338
+raw_opensky,202212,4 duration <5 min or >20 h (or bad timestamp),156
+raw_opensky,202212,1 missing origin/destination/icao24,64845
+raw_opensky,202212,2 origin equals destination,10738
+raw_opensky,202212,4 duration <5 min or >20 h (or bad timestamp),34
+raw_opensky,202212,1 invalid icao24,0
+raw_opensky,202212,5 duplicate flight,239
+raw_opensky,202212,raw rows,2669349
+raw_opensky,202212,clean rows kept,1492582
+raw_airports,,placeholder airports added for unknown codes,1733
+raw_airlines,,removed: no valid ICAO code or duplicate code,388
+aircraft,,aircraft with unknown typecode (set to UNKN),98585
+raw_caa,,blank rows (empty last line of each file),12
+raw_caa,,rows with an unmapped airport,0
+raw_eurocontrol,,rows with no date or airport,0
+raw_weather_daily,,"columns dropped: snow, sunshine, cloud (mostly empty) + 12 *_source columns",0

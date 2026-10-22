@@ -1,10 +1,11 @@
 pandas
 numpy
-pyarrow
-matplotlib
-scikit-learn
-scipy
 sqlalchemy
 pymysql
-vaderSentiment
+pyarrow
+matplotlib
+statsmodels
+scikit-learn
+streamlit
+plotly
 jupyter

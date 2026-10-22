@@ -1,0 +1,11 @@
+model,factor,effect (minutes),95% CI low,95% CI high,p-value,significant (p<0.05)
+Model 1: ATC delay / departure,Utilisation (+10 percentage points),0.282,0.244,0.319,0.0,yes
+Model 1: ATC delay / departure,Rain (+5 mm),0.002,-0.073,0.078,0.953,no
+Model 1: ATC delay / departure,Wind (+10 km/h),0.041,-0.064,0.146,0.442,no
+Model 1: ATC delay / departure,Weekend day,0.084,-0.041,0.209,0.188,no
+Model 1: ATC delay / departure,Summer passenger cap in force,-0.135,-0.257,-0.013,0.03,yes
+Model 2: extra min / arrival,Utilisation (+10 percentage points),0.783,0.224,1.341,0.006,yes
+Model 2: extra min / arrival,Rain (+5 mm),0.496,0.016,0.976,0.043,yes
+Model 2: extra min / arrival,Wind (+10 km/h),1.022,0.309,1.734,0.005,yes
+Model 2: extra min / arrival,Weekend day,0.649,-0.188,1.486,0.128,no
+Model 2: extra min / arrival,Summer passenger cap in force,-1.463,-2.211,-0.714,0.0,yes

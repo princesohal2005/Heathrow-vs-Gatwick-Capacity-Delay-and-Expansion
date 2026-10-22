@@ -1,0 +1,10 @@
+pandas
+numpy
+pyarrow
+matplotlib
+scikit-learn
+scipy
+sqlalchemy
+pymysql
+vaderSentiment
+jupyter

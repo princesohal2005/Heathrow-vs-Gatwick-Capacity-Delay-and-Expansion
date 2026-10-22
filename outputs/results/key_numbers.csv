@@ -1,0 +1,39 @@
+,value
+LHR avg daily movements (Mar-Dec 2022),1103
+LHR avg % of cap (Mar-Dec 2022),83.9
+LHR busiest day,"2022-06-21 (1,200 movements)"
+LHR days above 90% of cap,18
+LHR hours/day at >=80% of peak,14
+LHR busiest local hour,10:00
+"LHR avg delay 2022 (min, CAA)",20.4
+LHR on-time % 2022 (CAA),63.6
+LHR worst month (departures),July (31.9 min)
+LHR busy-day vs ATC delay correlation r,0.53
+LHR avg extra minutes per arrival,12.8
+LHR % arrivals with >10 extra min,45.1
+LHR worst arrival hour (extra min),06:00 (20.5 min)
+LHR ATC delay/dep - Dry and calm,1.38 min (179 days)
+LHR ATC delay/dep - Some rain or breezy,1.32 min (137 days)
+LHR ATC delay/dep - Bad weather,1.43 min (49 days)
+Movements per runway per day,Amsterdam 190; Madrid 241; Frankfurt 262; Paris CDG 280; London Heathrow 521
+BA share of Heathrow flights (OpenSky),49%
+Model 1 days,365
+Model 1 R2,0.296
+Model 1 adj R2,0.287
+Model 1 utilisation effect per +10pp (min/dep),0.282
+Model 1 utilisation p-value,2.4e-49
+Model 1 CV R2 / CV MAE / baseline MAE,0.27 / 0.41 / 0.47
+Model 1 time-split (Oct-Dec) R2 / MAE / baseline MAE,-0.09 / 0.57 / 0.53
+Model 1 rain / wind p-values,0.95 / 0.44
+"Model 1 summer-cap effect (min/dep), p","-0.14, p=0.03"
+Model 2 days,306
+Model 2 R2,0.123
+Model 2 utilisation effect per +10pp (min/arrival),0.783
+Model 2 utilisation p-value,0.006
+Model 2 CV R2 / CV MAE / baseline MAE,0.08 / 2.45 / 2.63
+Highest utilisation seen in 2022,91%
+2035 (2.5%): demand vs capacity without / with,125% / 79%
+2035 (2.5%): unmet flights without runway,"119,218"
+2035 (2.5%): predicted ATC delay/dep without / with,1.99 / 1.41 min
+Full again (95%) with runway at 1.5 / 2.5 / 3.5%,after 2050 / 2043 / 2038
+Overrun (100%) with runway at 1.5 / 2.5 / 3.5%,after 2050 / 2045 / 2040

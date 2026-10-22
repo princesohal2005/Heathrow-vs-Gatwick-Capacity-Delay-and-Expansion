@@ -1,0 +1,19 @@
+,value
+LHR avg daily movements (Mar-Dec 2022),1103
+LHR avg % of cap (Mar-Dec 2022),83.9
+LHR busiest day,"2022-06-21 (1,200 movements)"
+LHR days above 90% of cap,18
+LHR hours/day at >=80% of peak,14
+LHR busiest local hour,10:00
+"LHR avg delay 2022 (min, CAA)",20.4
+LHR on-time % 2022 (CAA),63.6
+LHR worst month (departures),July (31.9 min)
+LHR busy-day vs ATC delay correlation r,0.53
+LHR avg extra minutes per arrival,12.8
+LHR % arrivals with >10 extra min,45.1
+LHR worst arrival hour (extra min),06:00 (20.5 min)
+LHR ATC delay/dep - Dry and calm,1.38 min (179 days)
+LHR ATC delay/dep - Some rain or breezy,1.32 min (137 days)
+LHR ATC delay/dep - Bad weather,1.43 min (49 days)
+Movements per runway per day,Amsterdam 190; Madrid 241; Frankfurt 262; Paris CDG 280; London Heathrow 521
+BA share of Heathrow flights (OpenSky),49%

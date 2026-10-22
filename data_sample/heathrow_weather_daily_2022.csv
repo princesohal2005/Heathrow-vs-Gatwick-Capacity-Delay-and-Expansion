@@ -1,0 +1,366 @@
+year,month,day,temp,temp_source,tmin,tmin_source,tmax,tmax_source,rhum,rhum_source,prcp,prcp_source,snwd,snwd_source,wspd,wspd_source,wpgt,wpgt_source,pres,pres_source,tsun,tsun_source,cldc,cldc_source
+2022,1,1,13.3,ghcnd,12.5,ghcnd,15.7,ghcnd,86,isd_lite,2.5,ghcnd,,,17.8,isd_lite,40.8,dwd_mosmix,1017.3,isd_lite,,,,
+2022,1,2,11.5,ghcnd,9.1,isd_lite,13.1,isd_lite,86,isd_lite,1.3,ghcnd,,,22.6,isd_lite,55.0,dwd_mosmix dwd_poi,1010.4,isd_lite,,,,
+2022,1,3,9.8,ghcnd,8.6,isd_lite,10.8,isd_lite,84,isd_lite,0.5,ghcnd,,,20.9,isd_lite,46.0,dwd_mosmix dwd_poi,1007.9,isd_lite,,,,
+2022,1,4,5.1,ghcnd,1.7,isd_lite,8.2,isd_lite,86,isd_lite,0.0,ghcnd,,,13.6,isd_lite,33.3,dwd_mosmix,1001.5,isd_lite,,,,
+2022,1,5,3.0,ghcnd,0.6,isd_lite,6.6,ghcnd,78,isd_lite,4.3,ghcnd,,,14.9,isd_lite,31.5,dwd_mosmix,1013.9,isd_lite,,,,
+2022,1,6,2.5,ghcnd,-3.5,ghcnd,7.3,ghcnd,89,isd_lite,0.0,ghcnd,,,12.8,isd_lite,52.0,dwd_mosmix dwd_poi,1016.4,isd_lite,,,,
+2022,1,7,3.8,ghcnd,0.8,isd_lite,6.2,ghcnd,85,isd_lite,1.3,ghcnd,,,21.3,isd_lite,54.0,dwd_mosmix dwd_poi,1010.7,isd_lite,,,,
+2022,1,8,6.2,ghcnd,-0.1,ghcnd,10.5,ghcnd,89,isd_lite,0.3,ghcnd,,,18.4,isd_lite,48.0,dwd_mosmix dwd_poi,1001.5,isd_lite,,,,
+2022,1,9,4.6,ghcnd,1.8,ghcnd,8.9,ghcnd,82,isd_lite,5.1,ghcnd,,,13.2,isd_lite,33.3,dwd_mosmix,1003.0,isd_lite,,,,
+2022,1,10,5.7,ghcnd,2.0,ghcnd,8.5,isd_lite,93,isd_lite,0.0,ghcnd,,,7.1,isd_lite,24.1,dwd_mosmix,1018.4,isd_lite,,,,
+2022,1,11,9.3,ghcnd,7.8,isd_lite,10.4,ghcnd,96,isd_lite,0.5,ghcnd,,,9.0,isd_lite,22.2,dwd_mosmix,1029.9,isd_lite,,,,
+2022,1,12,4.8,ghcnd,0.9,isd_lite,9.1,ghcnd,92,isd_lite,2.5,ghcnd,,,4.2,isd_lite,14.8,dwd_mosmix,1040.6,isd_lite,,,0,isd_lite
+2022,1,13,3.3,ghcnd,-0.7,isd_lite,9.6,ghcnd,90,isd_lite,0.0,ghcnd,,,3.4,isd_lite,14.8,dwd_mosmix,1041.2,isd_lite,,,,
+2022,1,14,3.1,ghcnd,-1.5,ghcnd,9.5,ghcnd,89,isd_lite,0.3,ghcnd,,,3.2,isd_lite,14.8,dwd_mosmix,1036.1,isd_lite,,,0,isd_lite
+2022,1,15,2.9,ghcnd,-0.7,isd_lite,5.8,ghcnd,94,isd_lite,0.0,ghcnd,,,6.1,isd_lite,20.4,dwd_mosmix,1026.5,isd_lite,,,,
+2022,1,16,6.1,ghcnd,3.7,isd_lite,9.5,ghcnd,92,isd_lite,0.3,ghcnd,,,7.9,isd_lite,20.4,dwd_mosmix,1027.1,isd_lite,,,,
+2022,1,17,3.7,ghcnd,1.2,isd_lite,10.3,ghcnd,86,isd_lite,0.0,ghcnd,,,6.7,isd_lite,18.5,dwd_mosmix,1037.7,isd_lite,,,0,isd_lite
+2022,1,18,2.3,ghcnd,-3.2,ghcnd,7.5,ghcnd,94,isd_lite,0.0,ghcnd,,,4.6,isd_lite,16.7,dwd_mosmix,1037.2,isd_lite,,,,
+2022,1,19,6.1,ghcnd,3.7,isd_lite,9.4,ghcnd,83,isd_lite,0.3,ghcnd,,,11.9,isd_lite,29.6,dwd_mosmix,1028.0,isd_lite,,,,
+2022,1,20,3.0,ghcnd,0.2,ghcnd,6.0,ghcnd,75,isd_lite,0.0,ghcnd,,,9.5,isd_lite,22.2,dwd_mosmix,1036.0,isd_lite,,,,
+2022,1,21,1.9,ghcnd,-2.6,ghcnd,4.9,isd_lite,81,isd_lite,0.0,ghcnd,,,10.0,isd_lite,24.1,dwd_mosmix,1039.3,isd_lite,,,,
+2022,1,22,4.9,ghcnd,0.8,ghcnd,6.1,ghcnd,81,isd_lite,0.0,ghcnd,,,7.8,isd_lite,18.5,dwd_mosmix,1037.6,isd_lite,,,,
+2022,1,23,5.5,ghcnd,4.8,ghcnd,6.2,ghcnd,79,isd_lite,0.0,ghcnd,,,5.1,isd_lite,14.8,dwd_mosmix,1035.3,isd_lite,,,,
+2022,1,24,4.2,ghcnd,3.3,isd_lite,5.4,isd_lite,80,isd_lite,0.0,ghcnd,,,6.8,isd_lite,16.7,dwd_mosmix,1033.6,isd_lite,,,,
+2022,1,25,2.4,ghcnd,1.8,isd_lite,3.0,isd_lite,86,isd_lite,0.0,ghcnd,,,7.5,isd_lite,18.5,dwd_mosmix,1034.7,isd_lite,,,,
+2022,1,26,5.2,ghcnd,1.8,ghcnd,8.7,ghcnd,80,isd_lite,0.0,ghcnd,,,12.0,isd_lite,33.3,dwd_mosmix,1032.8,isd_lite,,,,
+2022,1,27,8.3,ghcnd,4.8,isd_lite,13.1,ghcnd,82,isd_lite,0.0,ghcnd,,,15.9,isd_lite,33.3,dwd_mosmix,1028.8,isd_lite,,,,
+2022,1,28,5.4,ghcnd,0.1,ghcnd,10.5,ghcnd,87,isd_lite,0.0,ghcnd,,,11.4,isd_lite,35.2,dwd_mosmix,1034.4,isd_lite,,,,
+2022,1,29,10.4,ghcnd,4.6,isd_lite,14.0,ghcnd,78,isd_lite,0.0,ghcnd,,,24.2,isd_lite,61.0,dwd_mosmix dwd_poi,1028.5,isd_lite,,,,
+2022,1,30,5.0,ghcnd,1.3,isd_lite,8.9,ghcnd,77,isd_lite,0.0,ghcnd,,,12.8,isd_lite,42.6,dwd_mosmix,1029.9,isd_lite,,,,
+2022,1,31,6.8,ghcnd,4.7,isd_lite,8.5,isd_lite,66,isd_lite,0.5,ghcnd,,,22.8,isd_lite,67.0,dwd_mosmix dwd_poi,1023.7,isd_lite,,,,
+2022,2,1,10.1,ghcnd,3.9,ghcnd,14.8,ghcnd,77,isd_lite,0.5,ghcnd,,,22.3,isd_lite,50.0,dwd_mosmix dwd_poi,1022.0,isd_lite,,,,
+2022,2,2,9.9,ghcnd,7.7,isd_lite,12.2,ghcnd,82,isd_lite,0.0,ghcnd,,,16.1,isd_lite,37.0,dwd_mosmix,1022.4,isd_lite,,,,
+2022,2,3,9.0,ghcnd,7.3,isd_lite,10.1,ghcnd,80,isd_lite,0.0,ghcnd,,,16.5,isd_lite,33.3,dwd_mosmix,1014.8,isd_lite,,,,
+2022,2,4,7.1,ghcnd,3.3,isd_lite,10.3,ghcnd,78,isd_lite,0.0,ghcnd,,,21.7,isd_lite,52.0,dwd_mosmix dwd_poi,1011.7,isd_lite,,,,
+2022,2,5,6.7,ghcnd,2.0,ghcnd,11.0,ghcnd,78,isd_lite,3.8,ghcnd,,,26.0,isd_lite,61.0,dwd_mosmix dwd_poi,1018.7,isd_lite,,,,
+2022,2,6,9.2,ghcnd,6.0,isd_lite,11.7,ghcnd,75,isd_lite,0.5,ghcnd,,,34.0,isd_lite,74.0,dwd_poi dwd_mosmix,1008.0,isd_lite,,,,
+2022,2,7,6.9,ghcnd,1.7,isd_lite,10.6,isd_lite,77,isd_lite,1.5,ghcnd,,,18.0,isd_lite,35.2,dwd_mosmix,1025.4,isd_lite,,,,
+2022,2,8,11.1,ghcnd,9.2,ghcnd,12.3,isd_lite,74,isd_lite,0.0,ghcnd,,,22.8,isd_lite,40.8,dwd_mosmix,1026.8,isd_lite,,,,
+2022,2,9,10.3,ghcnd,8.1,isd_lite,14.4,ghcnd,84,isd_lite,0.0,ghcnd,,,14.4,isd_lite,31.5,dwd_mosmix,1023.6,isd_lite,,,,
+2022,2,10,5.9,ghcnd,2.0,isd_lite,8.0,isd_lite,77,isd_lite,1.3,ghcnd,,,13.9,isd_lite,33.3,dwd_mosmix,1023.2,isd_lite,,,,
+2022,2,11,4.1,ghcnd,-0.2,ghcnd,9.4,ghcnd,76,isd_lite,0.0,ghcnd,,,9.3,isd_lite,24.1,dwd_mosmix,1031.7,isd_lite,,,,
+2022,2,12,5.4,ghcnd,-0.4,ghcnd,8.8,ghcnd,76,isd_lite,0.0,ghcnd,,,18.0,isd_lite,50.0,dwd_mosmix dwd_poi,1021.9,isd_lite,,,,
+2022,2,13,8.2,ghcnd,5.8,ghcnd,9.8,isd_lite,88,isd_lite,0.0,ghcnd,,,24.6,isd_lite,54.0,dwd_mosmix dwd_poi,1001.6,isd_lite,,,,
+2022,2,14,7.4,ghcnd,5.2,isd_lite,9.4,ghcnd,85,isd_lite,14.2,ghcnd,,,20.7,isd_lite,59.0,dwd_mosmix dwd_poi,999.3,isd_lite,,,,
+2022,2,15,7.2,ghcnd,2.2,ghcnd,9.9,isd_lite,90,isd_lite,1.5,ghcnd,,,19.2,isd_lite,52.0,dwd_mosmix dwd_poi,1006.6,isd_lite,,,,
+2022,2,16,12.7,ghcnd,8.8,ghcnd,15.1,ghcnd,86,isd_lite,5.8,ghcnd,,,35.6,isd_lite,85.0,dwd_poi dwd_mosmix,996.3,isd_lite,,,,
+2022,2,17,9.7,ghcnd,7.8,isd_lite,12.4,ghcnd,67,isd_lite,0.5,ghcnd,,,29.3,isd_lite,74.0,dwd_poi dwd_mosmix,1008.1,isd_lite,,,,
+2022,2,18,8.2,ghcnd,4.1,isd_lite,11.3,isd_lite,74,isd_lite,0.8,ghcnd,,,41.2,isd_lite,113.0,dwd_poi dwd_mosmix,997.5,isd_lite dwd_poi,,,,
+2022,2,19,6.2,ghcnd,2.4,ghcnd,10.5,ghcnd,79,isd_lite,0.8,ghcnd,,,27.4,isd_lite,65.0,dwd_mosmix dwd_poi,1010.2,isd_lite,,,,
+2022,2,20,10.2,ghcnd,5.5,isd_lite,12.4,ghcnd,82,isd_lite,4.6,ghcnd,,,36.2,isd_lite,93.0,dwd_poi dwd_mosmix,1003.8,isd_lite,,,,
+2022,2,21,7.9,ghcnd,4.2,ghcnd,11.7,ghcnd,65,isd_lite,4.3,ghcnd,,,33.5,isd_lite,81.0,dwd_poi dwd_mosmix,1009.9,isd_lite,,,,
+2022,2,22,9.2,ghcnd,4.4,ghcnd,13.6,ghcnd,74,isd_lite,0.3,ghcnd,,,20.3,isd_lite,63.0,dwd_mosmix dwd_poi,1018.9,isd_lite,,,,
+2022,2,23,7.0,ghcnd,1.7,ghcnd,10.7,ghcnd,82,isd_lite,0.0,ghcnd,,,20.5,isd_lite,46.0,dwd_mosmix dwd_poi,1021.1,isd_lite,,,,
+2022,2,24,6.3,ghcnd,3.2,isd_lite,9.0,isd_lite,76,isd_lite,0.0,ghcnd,,,25.2,isd_lite,74.0,dwd_mosmix dwd_poi,1011.4,isd_lite,,,,
+2022,2,25,6.2,ghcnd,2.1,isd_lite,11.5,ghcnd,66,isd_lite,3.0,ghcnd,,,16.3,isd_lite,50.0,dwd_mosmix dwd_poi,1025.6,isd_lite,,,,
+2022,2,26,4.9,ghcnd,-0.3,isd_lite,10.9,ghcnd,75,isd_lite,0.0,ghcnd,,,12.8,isd_lite,35.2,dwd_mosmix,1029.9,isd_lite,,,,
+2022,2,27,5.7,ghcnd,1.4,isd_lite,11.2,ghcnd,68,isd_lite,0.0,ghcnd,,,18.0,isd_lite,37.0,dwd_mosmix,1024.5,isd_lite,,,0,isd_lite
+2022,2,28,8.7,ghcnd,3.0,ghcnd,12.4,ghcnd,83,isd_lite,0.0,ghcnd,,,14.1,isd_lite,35.2,dwd_mosmix,1024.0,isd_lite,,,,
+2022,3,1,8.2,ghcnd,7.3,isd_lite,9.6,isd_lite,95,isd_lite,5.6,ghcnd,,,13.4,isd_lite,27.8,dwd_mosmix,1025.5,isd_lite,,,,
+2022,3,2,6.8,ghcnd,6.4,isd_lite,7.7,isd_lite,92,isd_lite,12.7,ghcnd,,,13.9,isd_lite,27.8,dwd_mosmix,1020.8,isd_lite,,,,
+2022,3,3,8.4,ghcnd,4.4,ghcnd,12.4,ghcnd,87,isd_lite,2.5,ghcnd,,,11.2,isd_lite,27.8,dwd_mosmix,1015.2,isd_lite,,,,
+2022,3,4,7.3,ghcnd,6.5,isd_lite,8.6,isd_lite,89,isd_lite,0.3,ghcnd,,,9.7,isd_lite,20.4,dwd_mosmix,1019.2,isd_lite,,,,
+2022,3,5,6.2,ghcnd,4.1,isd_lite,7.3,isd_lite,81,isd_lite,0.3,ghcnd,,,15.7,isd_lite,33.3,dwd_mosmix,1023.7,isd_lite,,,,
+2022,3,6,5.3,ghcnd,3.6,ghcnd,8.1,ghcnd,68,isd_lite,0.5,ghcnd,,,17.4,isd_lite,33.3,dwd_mosmix,1028.5,isd_lite,,,,
+2022,3,7,4.4,ghcnd,1.3,isd_lite,7.4,isd_lite,70,isd_lite,0.0,ghcnd,,,18.2,isd_lite,46.0,dwd_mosmix dwd_poi,1024.2,isd_lite,,,,
+2022,3,8,6.1,ghcnd,-0.5,ghcnd,12.9,ghcnd,67,isd_lite,0.0,ghcnd,,,18.5,isd_lite,38.9,dwd_mosmix,1014.8,isd_lite,,,,
+2022,3,9,9.9,ghcnd,6.5,ghcnd,13.2,ghcnd,76,isd_lite,0.0,ghcnd,,,19.3,isd_lite,48.0,dwd_mosmix dwd_poi,1016.2,isd_lite,,,,
+2022,3,10,11.4,ghcnd,6.4,ghcnd,16.0,ghcnd,73,isd_lite,0.0,ghcnd,,,16.2,isd_lite,37.0,dwd_mosmix,1015.7,isd_lite,,,,
+2022,3,11,10.2,ghcnd,8.4,isd_lite,12.5,ghcnd,83,isd_lite,0.0,ghcnd,,,22.1,isd_lite,54.0,dwd_mosmix dwd_poi,1004.7,isd_lite,,,,
+2022,3,12,9.6,ghcnd,7.3,isd_lite,13.0,ghcnd,77,isd_lite,4.3,ghcnd,,,22.4,isd_lite,48.0,dwd_mosmix dwd_poi,1008.0,isd_lite,,,,
+2022,3,13,9.3,ghcnd,7.2,isd_lite,11.6,ghcnd,83,isd_lite,0.5,ghcnd,,,19.4,isd_lite,46.0,dwd_mosmix dwd_poi,1007.2,isd_lite,,,,
+2022,3,14,8.0,ghcnd,3.4,ghcnd,13.3,ghcnd,84,isd_lite,0.5,ghcnd,,,9.2,isd_lite,27.8,dwd_mosmix,1023.0,isd_lite,,,,
+2022,3,15,10.1,ghcnd,4.5,ghcnd,16.0,ghcnd,77,isd_lite,0.0,ghcnd,,,9.5,isd_lite,24.1,dwd_mosmix,1021.8,isd_lite,,,,
+2022,3,16,9.1,ghcnd,6.4,isd_lite,10.6,isd_lite,92,isd_lite,0.0,ghcnd,,,11.4,isd_lite,46.0,dwd_mosmix dwd_poi,1018.3,isd_lite,,,,
+2022,3,17,8.1,ghcnd,1.7,ghcnd,14.2,ghcnd,71,isd_lite,10.9,ghcnd,,,13.6,isd_lite,31.5,dwd_mosmix,1031.5,isd_lite dwd_poi,,,,
+2022,3,18,9.1,ghcnd,2.7,ghcnd,16.1,ghcnd,75,isd_lite,0.0,ghcnd,,,11.2,isd_lite,35.2,dwd_mosmix,1041.7,isd_lite dwd_poi,,,0,isd_lite
+2022,3,19,10.0,ghcnd,7.4,isd_lite,14.1,ghcnd,64,isd_lite,0.0,ghcnd,,,21.5,isd_lite,52.0,dwd_mosmix dwd_poi,1036.9,isd_lite dwd_poi,,,0,isd_lite
+2022,3,20,7.8,ghcnd,4.0,isd_lite,12.1,ghcnd,58,isd_lite,0.0,ghcnd,,,11.1,isd_lite,25.9,dwd_mosmix,1028.1,isd_lite,,,,
+2022,3,21,8.9,ghcnd,0.5,ghcnd,17.3,ghcnd,64,isd_lite,0.0,ghcnd,,,8.4,isd_lite,27.8,dwd_mosmix,1028.0,isd_lite,,,,
+2022,3,22,13.3,ghcnd,8.8,isd_lite,19.9,ghcnd,59,isd_lite,0.0,ghcnd,,,11.9,isd_lite,31.5,dwd_mosmix,1028.2,isd_lite,,,,
+2022,3,23,12.5,ghcnd,5.1,ghcnd,19.8,ghcnd,58,isd_lite,0.0,ghcnd,,,7.0,isd_lite,22.2,dwd_mosmix,1029.5,isd_lite dwd_poi,,,,
+2022,3,24,11.6,ghcnd,3.8,ghcnd,19.0,ghcnd,55,isd_lite,0.0,ghcnd,,,4.2,isd_lite,18.5,dwd_mosmix,1029.8,isd_lite dwd_poi,,,0,isd_lite
+2022,3,25,11.0,ghcnd,4.7,ghcnd,17.7,ghcnd,57,isd_lite,0.0,ghcnd,,,9.1,isd_lite,27.8,dwd_mosmix,1031.4,isd_lite dwd_poi,,,0,isd_lite
+2022,3,26,11.3,ghcnd,5.1,ghcnd,18.3,ghcnd,58,isd_lite,0.0,ghcnd,,,12.2,isd_lite,31.5,dwd_mosmix,1032.6,isd_lite dwd_poi,,,0,isd_lite
+2022,3,27,8.6,ghcnd,5.5,isd_lite,13.2,ghcnd,85,isd_lite,0.0,ghcnd,,,10.0,isd_lite,25.9,dwd_mosmix,1031.6,isd_lite,,,,
+2022,3,28,9.8,ghcnd,3.6,ghcnd,16.8,ghcnd,80,isd_lite,0.0,ghcnd,,,5.7,isd_lite,20.4,dwd_mosmix,1023.0,isd_lite,,,,
+2022,3,29,9.3,ghcnd,7.7,isd_lite,12.2,ghcnd,78,isd_lite,0.0,ghcnd,,,12.1,isd_lite,27.8,dwd_mosmix,1012.3,isd_lite,,,,
+2022,3,30,7.3,ghcnd,4.3,isd_lite,11.2,ghcnd,82,isd_lite,0.5,ghcnd,,,12.1,isd_lite,31.5,dwd_mosmix,1006.4,isd_lite,,,,
+2022,3,31,3.6,ghcnd,1.4,isd_lite,7.9,ghcnd,68,isd_lite,0.0,ghcnd,,,19.5,isd_lite,61.0,dwd_mosmix dwd_poi,1009.3,isd_lite,,,,
+2022,4,1,4.3,ghcnd,1.1,isd_lite,9.2,ghcnd,63,isd_lite,0.0,ghcnd,,,18.2,isd_lite,61.0,dwd_mosmix dwd_poi,1016.8,isd_lite,,,,
+2022,4,2,4.2,ghcnd,0.0,ghcnd,9.9,ghcnd,70,isd_lite,0.0,ghcnd,,,9.2,isd_lite,24.1,dwd_mosmix,1022.8,isd_lite dwd_poi,,,,
+2022,4,3,5.0,ghcnd,-1.2,ghcnd,10.9,ghcnd,64,isd_lite,0.0,ghcnd,,,9.4,isd_lite,31.5,dwd_mosmix,1025.6,isd_lite,,,,
+2022,4,4,9.8,ghcnd,5.2,isd_lite,14.7,isd_lite,81,isd_lite,1.8,ghcnd,,,22.2,isd_lite,42.6,dwd_mosmix,1013.3,isd_lite,,,,
+2022,4,5,11.8,ghcnd,10.0,isd_lite,14.9,ghcnd,73,isd_lite,1.5,ghcnd,,,22.7,isd_lite,42.6,dwd_mosmix,1009.0,isd_lite,,,,
+2022,4,6,10.9,ghcnd,9.3,isd_lite,16.0,ghcnd,78,isd_lite,0.0,ghcnd,,,28.6,isd_lite,70.0,dwd_poi dwd_mosmix,997.7,isd_lite,,,,
+2022,4,7,9.6,ghcnd,5.7,isd_lite,14.0,ghcnd,62,isd_lite,9.4,ghcnd,,,36.5,isd_lite,85.0,dwd_poi dwd_mosmix,989.8,isd_lite,,,,
+2022,4,8,6.9,ghcnd,2.5,ghcnd,11.7,ghcnd,64,isd_lite,0.0,ghcnd,,,9.2,isd_lite,24.1,dwd_mosmix,1000.7,isd_lite,,,,
+2022,4,9,7.1,ghcnd,0.9,ghcnd,12.6,ghcnd,62,isd_lite,0.3,ghcnd,,,11.2,isd_lite,27.8,dwd_mosmix,1015.1,isd_lite,,,,
+2022,4,10,7.8,ghcnd,1.0,ghcnd,13.4,ghcnd,58,isd_lite,0.0,ghcnd,,,9.9,isd_lite,31.5,dwd_mosmix,1018.9,isd_lite dwd_poi,,,,
+2022,4,11,11.7,ghcnd,4.4,ghcnd,18.8,ghcnd,57,isd_lite,0.0,ghcnd,,,20.3,isd_lite,48.0,dwd_mosmix dwd_poi,1010.1,isd_lite,,,,
+2022,4,12,13.2,ghcnd,9.2,ghcnd,18.6,ghcnd,73,isd_lite dwd_poi,0.3,ghcnd,,,13.7,isd_lite dwd_poi,33.3,dwd_mosmix,1005.9,isd_lite dwd_poi,,,,
+2022,4,13,13.7,ghcnd,10.1,ghcnd,20.0,ghcnd,76,isd_lite,0.0,ghcnd,,,12.2,isd_lite,31.5,dwd_mosmix,1015.3,isd_lite,,,,
+2022,4,14,13.4,ghcnd,6.8,ghcnd,19.8,ghcnd,74,isd_lite,0.0,ghcnd,,,8.1,isd_lite,20.4,dwd_mosmix,1022.0,isd_lite,,,,
+2022,4,15,15.1,ghcnd,7.5,ghcnd,23.1,ghcnd,64,isd_lite,0.0,ghcnd,,,6.5,isd_lite,22.2,dwd_mosmix,1026.2,isd_lite,,,,
+2022,4,16,13.3,ghcnd,8.0,ghcnd,19.8,ghcnd,68,isd_lite,0.0,ghcnd,,,11.7,isd_lite,27.8,dwd_mosmix,1029.5,isd_lite,,,0,isd_lite
+2022,4,17,13.1,ghcnd,7.2,isd_lite,19.8,ghcnd,56,isd_lite,0.0,ghcnd,,,12.5,isd_lite,37.0,dwd_mosmix,1022.8,isd_lite dwd_poi,,,,
+2022,4,18,12.5,ghcnd,7.8,isd_lite,17.8,ghcnd,59,isd_lite,0.0,ghcnd,,,9.6,isd_lite,24.1,dwd_mosmix,1017.3,isd_lite,,,,
+2022,4,19,11.9,ghcnd,6.7,ghcnd,16.4,ghcnd,64,isd_lite,0.0,ghcnd,,,9.9,isd_lite,27.8,dwd_mosmix,1016.3,isd_lite,,,,
+2022,4,20,12.1,ghcnd,6.9,ghcnd,19.1,ghcnd,61,isd_lite,0.0,ghcnd,,,13.3,isd_lite,33.3,dwd_mosmix,1016.2,isd_lite dwd_poi,,,,
+2022,4,21,12.7,ghcnd,7.0,isd_lite,19.2,ghcnd,58,isd_lite,0.0,ghcnd,,,14.5,isd_lite,37.0,dwd_mosmix,1012.4,isd_lite,,,,
+2022,4,22,11.7,ghcnd,8.2,isd_lite,17.2,ghcnd,64,isd_lite,0.0,ghcnd,,,17.7,isd_lite,38.9,dwd_mosmix,1007.8,isd_lite dwd_poi,,,,
+2022,4,23,12.8,ghcnd,9.3,isd_lite,18.0,ghcnd,68,isd_lite,0.0,ghcnd,,,18.9,isd_lite,50.0,dwd_mosmix dwd_poi,1003.5,isd_lite,,,,
+2022,4,24,12.6,ghcnd,7.7,ghcnd,18.9,ghcnd,61,isd_lite,0.0,ghcnd,,,15.4,isd_lite,31.5,dwd_mosmix,1008.0,isd_lite dwd_poi,,,,
+2022,4,25,9.7,ghcnd,6.4,isd_lite,14.5,ghcnd,72,isd_lite,0.0,ghcnd,,,10.7,isd_lite,24.1,dwd_mosmix,1015.8,isd_lite,,,,
+2022,4,26,10.4,ghcnd,4.4,ghcnd,16.6,ghcnd,62,isd_lite,3.3,ghcnd,,,10.4,isd_lite,25.9,dwd_mosmix,1021.9,isd_lite,,,,
+2022,4,27,8.9,ghcnd,5.5,ghcnd,11.7,ghcnd,65,isd_lite,0.0,ghcnd,,,11.4,isd_lite,29.6,dwd_mosmix,1027.5,isd_lite,,,,
+2022,4,28,10.1,ghcnd,6.0,ghcnd,14.9,ghcnd,65,isd_lite,0.0,ghcnd,,,11.0,isd_lite,24.1,dwd_mosmix,1030.9,isd_lite,,,,
+2022,4,29,8.8,ghcnd,5.7,ghcnd,11.4,ghcnd,66,isd_lite,0.0,ghcnd,,,10.2,isd_lite,25.9,dwd_mosmix,1031.9,isd_lite,,,,
+2022,4,30,11.1,ghcnd,3.3,isd_lite,18.4,ghcnd,60,isd_lite,0.0,ghcnd,,,7.1,isd_lite,22.2,dwd_mosmix,1029.4,isd_lite,,,,
+2022,5,1,11.7,ghcnd,9.9,isd_lite,14.6,ghcnd,70,isd_lite,0.0,ghcnd,,,10.3,isd_lite,22.2,dwd_mosmix,1023.5,isd_lite,,,,
+2022,5,2,12.6,ghcnd,9.0,ghcnd,17.1,ghcnd,73,isd_lite,0.3,ghcnd,,,5.4,isd_lite,16.7,dwd_mosmix,1021.1,isd_lite,,,,
+2022,5,3,12.7,ghcnd,10.6,ghcnd,16.1,ghcnd,75,isd_lite,0.0,ghcnd,,,8.0,isd_lite,22.2,dwd_mosmix,1021.2,isd_lite,,,,
+2022,5,4,13.3,ghcnd,10.6,isd_lite,20.0,ghcnd,78,isd_lite,0.0,ghcnd,,,10.8,isd_lite,29.6,dwd_mosmix,1019.2,isd_lite,,,,
+2022,5,5,14.1,ghcnd,7.5,ghcnd,19.9,ghcnd,70,isd_lite,2.0,ghcnd,,,9.4,isd_lite,24.1,dwd_mosmix,1023.6,isd_lite dwd_poi,,,,
+2022,5,6,15.3,ghcnd,9.2,ghcnd,23.3,ghcnd,69,isd_lite,0.0,ghcnd,,,14.2,isd_lite,35.2,dwd_mosmix,1025.2,isd_lite,,,,
+2022,5,7,14.6,ghcnd,12.5,isd_lite,20.3,ghcnd,80,isd_lite,0.8,ghcnd,,,11.2,isd_lite,24.1,dwd_mosmix,1025.4,isd_lite dwd_poi,,,,
+2022,5,8,13.5,ghcnd,9.9,isd_lite,20.6,ghcnd,64,isd_lite,1.0,ghcnd,,,13.8,isd_lite,24.1,dwd_mosmix,1028.6,isd_lite,,,,
+2022,5,9,15.0,ghcnd,6.0,ghcnd,23.4,ghcnd,65,isd_lite,0.0,ghcnd,,,15.9,isd_lite,50.0,dwd_mosmix dwd_poi,1023.3,isd_lite dwd_poi,,,,
+2022,5,10,15.8,ghcnd,13.7,isd_lite,20.9,ghcnd,69,isd_lite,0.0,ghcnd,,,19.3,isd_lite,38.9,dwd_mosmix,1015.0,isd_lite,,,,
+2022,5,11,13.6,ghcnd,11.5,isd_lite,16.1,ghcnd,81,isd_lite,0.3,ghcnd,,,21.4,isd_lite,54.0,dwd_mosmix dwd_poi,1010.4,isd_lite,,,,
+2022,5,12,13.2,ghcnd,7.0,ghcnd,18.9,ghcnd,69,isd_lite,3.3,ghcnd,1,ghcnd,17.5,isd_lite,38.9,dwd_mosmix,1018.1,isd_lite,,,,
+2022,5,13,14.8,ghcnd,10.4,isd_lite,21.4,ghcnd,64,isd_lite,0.0,ghcnd,,,22.6,isd_lite metar,46.0,dwd_mosmix dwd_poi,1019.8,isd_lite dwd_poi,,,,
+2022,5,14,15.3,ghcnd,7.8,ghcnd,23.4,ghcnd,65,isd_lite,0.0,ghcnd,,,9.3,isd_lite,25.9,dwd_mosmix,1020.8,isd_lite dwd_poi,,,,
+2022,5,15,15.5,ghcnd,12.9,ghcnd,18.9,ghcnd,77,isd_lite,0.5,ghcnd,,,12.1,isd_lite,33.3,dwd_mosmix,1015.5,isd_lite,,,,
+2022,5,16,16.4,ghcnd,12.2,ghcnd,23.1,ghcnd,78,isd_lite,2.5,ghcnd,,,17.5,isd_lite,46.0,dwd_mosmix dwd_poi,1014.1,isd_lite,,,,
+2022,5,17,18.9,ghcnd,10.9,ghcnd,27.5,ghcnd,68,isd_lite,0.0,ghcnd,,,14.5,isd_lite,50.0,dwd_mosmix dwd_poi,1017.2,isd_lite,,,,
+2022,5,18,17.5,ghcnd,11.1,ghcnd,23.1,ghcnd,62,isd_lite,0.5,ghcnd,,,15.2,isd_lite,33.3,dwd_mosmix,1018.8,isd_lite,,,,
+2022,5,19,17.2,ghcnd,13.9,ghcnd,22.4,ghcnd,66,isd_lite,0.5,ghcnd,,,13.4,isd_lite,31.5,dwd_mosmix,1018.0,isd_lite dwd_poi,,,,
+2022,5,20,13.9,ghcnd,12.3,isd_lite,19.0,ghcnd,74,isd_lite,0.0,ghcnd,,,15.4,isd_lite,46.0,dwd_mosmix dwd_poi,1018.7,isd_lite dwd_poi,,,,
+2022,5,21,15.2,ghcnd,9.5,ghcnd,22.0,ghcnd,63,isd_lite,2.8,ghcnd,,,15.5,isd_lite,33.3,dwd_mosmix,1020.7,isd_lite,,,,
+2022,5,22,16.7,ghcnd,10.0,isd_lite,23.8,ghcnd,62,isd_lite,0.0,ghcnd,,,10.0,isd_lite metar,27.8,dwd_mosmix,1013.7,isd_lite,,,,
+2022,5,23,14.7,ghcnd,11.6,isd_lite dwd_poi,20.7,ghcnd,70,isd_lite dwd_poi,0.0,ghcnd,,,10.6,isd_lite dwd_poi,31.5,dwd_mosmix,1002.9,isd_lite dwd_poi,,,,
+2022,5,24,13.3,ghcnd,9.8,ghcnd,19.8,ghcnd,74,isd_lite,4.6,ghcnd,,,14.8,isd_lite,35.2,dwd_mosmix,1005.8,isd_lite,,,,
+2022,5,25,13.7,ghcnd,9.3,isd_lite,19.4,ghcnd,75,isd_lite,2.8,ghcnd,,,23.3,isd_lite metar,48.0,dwd_mosmix dwd_poi,1013.4,isd_lite,,,,
+2022,5,26,15.6,ghcnd,10.5,ghcnd,21.8,ghcnd,75,isd_lite,0.5,ghcnd,,,21.4,isd_lite metar,48.0,dwd_mosmix dwd_poi,1021.1,isd_lite dwd_poi,,,,
+2022,5,27,16.3,ghcnd,13.2,isd_lite,20.8,ghcnd,60,isd_lite,0.0,ghcnd,,,15.5,isd_lite metar,29.6,dwd_mosmix,1024.3,isd_lite,,,,
+2022,5,28,13.9,ghcnd,8.6,ghcnd,19.1,ghcnd,56,isd_lite,0.0,ghcnd,,,10.9,isd_lite metar,24.1,dwd_mosmix,1025.0,isd_lite dwd_poi,,,,
+2022,5,29,12.2,ghcnd,7.9,ghcnd,17.0,ghcnd,57,isd_lite,0.0,ghcnd,,,10.5,isd_lite,24.1,dwd_mosmix,1019.6,isd_lite,,,,
+2022,5,30,10.2,ghcnd,5.6,ghcnd,16.1,ghcnd,79,isd_lite,0.0,ghcnd,,,10.7,isd_lite metar,27.8,dwd_mosmix,1013.8,isd_lite,,,,
+2022,5,31,11.6,ghcnd,8.6,ghcnd,16.4,ghcnd,84,isd_lite,5.3,ghcnd,,,10.2,isd_lite metar,48.0,dwd_mosmix dwd_poi,1012.4,isd_lite,,,,
+2022,6,1,13.4,ghcnd,8.0,ghcnd,18.7,ghcnd,70,isd_lite,6.6,ghcnd,,,7.6,isd_lite metar,25.9,dwd_mosmix,1016.9,isd_lite,,,,
+2022,6,2,15.2,ghcnd,8.1,ghcnd,22.3,ghcnd,62,isd_lite,0.0,ghcnd,,,9.7,isd_lite,,,1019.9,isd_lite,,,,
+2022,6,3,17.2,ghcnd,11.3,isd_lite,23.3,ghcnd,60,isd_lite,0.0,ghcnd,,,13.6,isd_lite,,,1017.8,isd_lite,,,,
+2022,6,4,15.4,ghcnd,12.2,isd_lite,21.6,ghcnd,67,isd_lite,0.0,ghcnd,,,18.6,isd_lite metar,,,1019.9,isd_lite,,,,
+2022,6,5,12.8,ghcnd,11.0,ghcnd,15.2,ghcnd,90,isd_lite,10.9,ghcnd,,,8.4,isd_lite,,,1016.3,isd_lite,,,,
+2022,6,6,14.2,ghcnd,11.9,ghcnd,18.2,ghcnd,86,isd_lite,6.9,ghcnd,,,12.2,isd_lite,,,1014.6,isd_lite,,,,
+2022,6,7,16.3,ghcnd,9.6,ghcnd,22.4,ghcnd,74,isd_lite,0.0,ghcnd,,,11.6,isd_lite metar,,,1011.8,isd_lite,,,,
+2022,6,8,17.4,ghcnd,14.1,isd_lite,23.5,ghcnd,68,isd_lite,0.8,ghcnd,,,22.4,isd_lite metar,,,1005.8,isd_lite dwd_poi,,,,
+2022,6,9,16.0,ghcnd,11.0,ghcnd,21.0,ghcnd,73,isd_lite,0.0,ghcnd,,,18.6,isd_lite metar,,,1015.0,isd_lite dwd_poi,,,,
+2022,6,10,18.4,ghcnd,15.5,isd_lite,24.5,ghcnd,67,isd_lite,0.5,ghcnd,,,20.5,isd_lite metar,,,1018.3,isd_lite dwd_poi,,,,
+2022,6,11,17.3,ghcnd,11.5,ghcnd,23.8,ghcnd,64,isd_lite,0.0,ghcnd,,,19.2,isd_lite metar,,,1021.5,isd_lite,,,,
+2022,6,12,16.6,ghcnd,10.7,ghcnd,22.9,ghcnd,60,isd_lite,0.0,ghcnd,,,17.4,isd_lite metar,,,1023.5,isd_lite dwd_poi,,,,
+2022,6,13,16.1,ghcnd,9.6,ghcnd,21.7,ghcnd,57,isd_lite,0.0,ghcnd,,,10.2,isd_lite metar,,,1024.5,isd_lite,,,,
+2022,6,14,18.2,ghcnd,9.8,ghcnd,24.9,ghcnd,56,isd_lite,0.0,ghcnd,,,10.3,isd_lite metar,27.8,dwd_mosmix,1020.9,isd_lite dwd_poi,,,0,isd_lite
+2022,6,15,20.4,ghcnd,11.3,ghcnd,27.9,ghcnd,52,isd_lite,0.0,ghcnd,,,8.4,isd_lite metar,22.2,dwd_mosmix,1018.5,isd_lite,,,,
+2022,6,16,22.0,ghcnd,14.2,isd_lite,29.4,ghcnd,49,isd_lite,0.0,ghcnd,,,9.2,isd_lite metar,29.6,dwd_mosmix,1021.4,isd_lite,,,,
+2022,6,17,24.4,ghcnd,15.3,ghcnd,32.7,ghcnd,48,isd_lite,0.0,ghcnd,,,17.2,isd_lite,50.0,dwd_mosmix dwd_poi,1019.7,isd_lite dwd_poi,,,,
+2022,6,18,18.2,ghcnd,11.9,isd_lite,24.8,ghcnd,73,isd_lite,0.0,ghcnd,,,13.1,isd_lite,27.8,dwd_mosmix,1017.9,isd_lite,,,,
+2022,6,19,14.6,ghcnd,9.7,ghcnd,19.7,ghcnd,68,isd_lite,1.8,ghcnd,,,11.9,isd_lite,25.9,dwd_mosmix,1015.1,isd_lite,,,,
+2022,6,20,16.7,ghcnd,11.4,ghcnd,22.5,ghcnd,58,isd_lite dwd_poi,0.3,ghcnd,,,11.6,isd_lite dwd_poi,33.3,dwd_mosmix,1018.4,isd_lite dwd_poi,,,,
+2022,6,21,18.4,ghcnd,10.6,ghcnd,26.2,ghcnd,51,isd_lite,0.0,ghcnd,,,9.6,isd_lite,22.2,dwd_mosmix,1014.8,isd_lite dwd_poi,,,0,isd_lite
+2022,6,22,20.3,ghcnd,12.5,ghcnd,27.9,ghcnd,50,isd_lite,0.0,ghcnd,,,11.6,isd_lite,29.6,dwd_mosmix,1013.4,isd_lite dwd_poi,,,0,isd_lite
+2022,6,23,19.3,ghcnd,13.9,ghcnd,26.7,ghcnd,66,isd_lite,0.0,ghcnd,,,8.9,isd_lite,25.9,dwd_mosmix,1009.8,isd_lite,,,,
+2022,6,24,17.7,ghcnd,14.5,ghcnd,22.5,ghcnd,70,isd_lite,0.3,ghcnd,,,19.2,isd_lite,42.6,dwd_mosmix,1004.9,isd_lite,,,,
+2022,6,25,16.2,ghcnd,12.4,ghcnd,22.3,ghcnd,68,isd_lite,1.5,ghcnd,,,20.8,isd_lite,48.0,dwd_mosmix dwd_poi,1007.5,isd_lite dwd_poi,,,,
+2022,6,26,16.5,ghcnd,11.0,ghcnd,22.8,ghcnd,57,isd_lite,0.0,ghcnd,,,21.1,isd_lite,46.0,dwd_mosmix dwd_poi,1011.9,isd_lite,,,,
+2022,6,27,15.6,ghcnd,11.7,ghcnd,21.0,ghcnd,67,isd_lite,0.0,ghcnd,,,19.0,isd_lite,38.9,dwd_mosmix,1016.0,isd_lite dwd_poi,,,,
+2022,6,28,16.5,ghcnd,11.3,isd_lite,23.2,ghcnd,61,isd_lite,0.5,ghcnd,,,19.4,isd_lite,50.0,dwd_mosmix dwd_poi,1017.7,isd_lite,,,,
+2022,6,29,16.6,ghcnd,14.3,isd_lite,22.0,ghcnd,71,isd_lite,0.0,ghcnd,,,17.0,isd_lite,37.0,dwd_mosmix,1012.1,isd_lite,,,,
+2022,6,30,15.8,ghcnd,13.5,isd_lite,20.7,ghcnd,72,isd_lite,0.8,ghcnd,,,12.9,isd_lite,33.3,dwd_mosmix,1011.9,isd_lite,,,,
+2022,7,1,15.9,ghcnd,12.5,isd_lite,22.1,ghcnd,69,isd_lite,0.0,ghcnd,,,17.8,isd_lite,40.8,dwd_mosmix,1016.3,isd_lite,,,,
+2022,7,2,16.8,ghcnd,11.8,ghcnd,23.8,ghcnd,69,isd_lite,2.3,ghcnd,,,20.2,isd_lite,46.0,dwd_mosmix dwd_poi,1018.3,isd_lite dwd_poi,,,,
+2022,7,3,17.6,ghcnd,10.6,ghcnd,24.2,ghcnd,64,isd_lite,0.0,ghcnd,,,12.8,isd_lite,27.8,dwd_mosmix,1019.3,isd_lite,,,,
+2022,7,4,17.4,ghcnd,11.3,ghcnd,23.3,ghcnd,56,isd_lite,0.0,ghcnd,,,13.8,isd_lite,31.5,dwd_mosmix,1021.4,isd_lite dwd_poi,,,,
+2022,7,5,17.7,ghcnd,10.8,ghcnd,22.3,ghcnd,59,isd_lite,0.0,ghcnd,,,10.4,isd_lite,24.1,dwd_mosmix,1024.9,isd_lite,,,,
+2022,7,6,19.1,ghcnd,12.5,ghcnd,25.3,ghcnd,60,isd_lite,0.0,ghcnd,,,13.8,isd_lite,31.5,dwd_mosmix,1026.7,isd_lite,,,,
+2022,7,7,20.1,ghcnd,16.6,ghcnd,25.2,ghcnd,59,isd_lite,0.0,ghcnd,,,11.7,isd_lite,25.9,dwd_mosmix,1028.4,isd_lite,,,,
+2022,7,8,21.8,ghcnd,13.8,ghcnd,28.7,ghcnd,56,isd_lite,0.0,ghcnd,,,7.8,isd_lite,22.2,dwd_mosmix,1031.6,isd_lite,,,,
+2022,7,9,21.4,ghcnd,15.5,ghcnd,27.5,ghcnd,54,isd_lite,0.0,ghcnd,,,10.3,isd_lite,24.1,dwd_mosmix,1030.1,isd_lite dwd_poi,,,,
+2022,7,10,21.8,ghcnd,14.6,ghcnd,29.7,ghcnd,55,isd_lite,0.0,ghcnd,,,9.7,isd_lite,25.9,dwd_mosmix,1026.8,isd_lite dwd_poi,,,0,isd_lite
+2022,7,11,24.1,ghcnd,16.5,ghcnd,31.8,ghcnd,46,isd_lite,0.0,ghcnd,,,10.5,isd_lite metar,29.6,dwd_mosmix,1023.2,isd_lite,,,,
+2022,7,12,25.4,ghcnd,19.7,ghcnd,31.0,isd_lite,47,isd_lite,0.0,ghcnd,,,11.3,isd_lite,31.5,dwd_mosmix,1022.0,isd_lite dwd_poi,,,,
+2022,7,13,23.8,ghcnd,21.1,isd_lite,28.7,ghcnd,48,isd_lite,0.0,ghcnd,,,9.4,isd_lite,22.2,dwd_mosmix,1021.4,isd_lite,,,,
+2022,7,14,20.1,ghcnd,15.0,ghcnd,25.3,ghcnd,51,isd_lite,0.0,ghcnd,,,11.4,isd_lite,25.9,dwd_mosmix,1022.7,isd_lite,,,,
+2022,7,15,20.1,ghcnd,13.2,ghcnd,27.2,ghcnd,49,isd_lite,0.0,ghcnd,,,9.7,isd_lite,27.8,dwd_mosmix,1023.9,isd_lite,,,,
+2022,7,16,21.6,ghcnd,14.0,ghcnd,29.1,ghcnd,51,isd_lite,0.0,ghcnd,,,7.6,isd_lite metar,25.9,dwd_mosmix,1024.8,isd_lite dwd_poi,,,0,isd_lite
+2022,7,17,23.7,ghcnd,15.5,ghcnd,30.8,ghcnd,43,isd_lite,0.0,ghcnd,,,11.3,isd_lite,31.5,dwd_mosmix,1025.0,isd_lite dwd_poi,,,,
+2022,7,18,27.6,ghcnd,17.7,ghcnd,37.1,ghcnd,34,isd_lite,0.0,ghcnd,,,9.7,isd_lite metar,33.3,dwd_mosmix,1019.4,isd_lite dwd_poi,,,,
+2022,7,19,29.8,ghcnd,22.1,isd_lite,40.2,ghcnd,34,isd_lite,0.0,ghcnd,,,14.2,isd_lite,50.0,dwd_mosmix dwd_poi,1012.0,isd_lite dwd_poi,,,,
+2022,7,20,21.4,ghcnd,17.7,isd_lite,27.2,ghcnd,70,isd_lite,0.8,ghcnd,,,17.7,isd_lite,33.3,dwd_mosmix,1015.5,isd_lite,,,,
+2022,7,21,19.8,ghcnd,15.8,ghcnd,24.2,ghcnd,69,isd_lite,4.1,ghcnd,,,10.2,isd_lite,27.8,dwd_mosmix,1021.3,isd_lite,,,,
+2022,7,22,19.1,ghcnd,16.5,isd_lite,23.0,ghcnd,66,isd_lite,0.0,ghcnd,,,16.6,isd_lite,29.6,dwd_mosmix,1020.2,isd_lite,,,,
+2022,7,23,20.3,ghcnd,15.6,ghcnd,27.9,ghcnd,65,isd_lite,0.5,ghcnd,,,15.3,isd_lite metar,37.0,dwd_mosmix,1018.6,isd_lite dwd_poi,,,,
+2022,7,24,22.0,ghcnd,17.9,ghcnd,29.0,ghcnd,61,isd_lite,0.0,ghcnd,,,24.3,isd_lite metar,52.0,dwd_mosmix dwd_poi,1014.1,isd_lite dwd_poi,,,,
+2022,7,25,19.9,ghcnd,17.9,isd_lite,24.9,ghcnd,65,isd_lite,0.0,ghcnd,,,21.4,isd_lite,42.6,dwd_mosmix,1010.5,isd_lite,,,,
+2022,7,26,17.8,ghcnd,15.0,ghcnd,22.8,ghcnd,65,isd_lite,0.0,ghcnd,,,9.4,isd_lite,22.2,dwd_mosmix,1019.1,isd_lite,,,,
+2022,7,27,18.1,ghcnd,13.7,ghcnd,22.1,ghcnd,65,isd_lite,0.0,ghcnd,,,12.1,isd_lite metar,25.9,dwd_mosmix,1020.2,isd_lite,,,,
+2022,7,28,19.4,ghcnd,15.5,ghcnd,25.2,ghcnd,55,isd_lite,0.0,ghcnd,,,15.0,isd_lite,31.5,dwd_mosmix,1017.4,isd_lite dwd_poi,,,,
+2022,7,29,20.8,ghcnd,14.4,ghcnd,28.4,ghcnd,53,isd_lite,0.0,ghcnd,,,8.2,isd_lite,24.1,dwd_mosmix,1018.4,isd_lite,,,,
+2022,7,30,21.2,ghcnd,15.9,ghcnd,27.0,ghcnd,61,isd_lite,0.0,ghcnd,,,14.2,isd_lite metar,33.3,dwd_mosmix,1018.3,isd_lite,,,,
+2022,7,31,22.4,ghcnd,19.8,ghcnd,27.6,ghcnd,68,isd_lite,0.0,ghcnd,,,19.2,isd_lite,37.0,dwd_mosmix,1016.2,isd_lite,,,,
+2022,8,1,21.9,ghcnd,18.2,isd_lite,27.8,ghcnd,62,isd_lite,0.0,ghcnd,,,10.5,isd_lite metar,31.5,dwd_mosmix,1018.0,isd_lite dwd_poi,,,,
+2022,8,2,21.7,ghcnd,18.3,isd_lite,26.9,ghcnd,71,isd_lite,0.0,ghcnd,,,18.7,isd_lite metar,42.6,dwd_mosmix,1015.3,isd_lite,,,,
+2022,8,3,21.5,ghcnd,17.8,ghcnd,27.2,ghcnd,75,isd_lite,0.0,ghcnd,,,17.5,isd_lite,37.0,dwd_mosmix,1013.5,isd_lite,,,,
+2022,8,4,20.3,ghcnd,15.8,ghcnd,25.5,ghcnd,55,isd_lite,0.0,ghcnd,,,12.3,isd_lite,25.9,dwd_mosmix,1015.2,isd_lite dwd_poi,,,,
+2022,8,5,18.6,ghcnd,14.3,ghcnd,23.3,ghcnd,44,isd_lite,0.0,ghcnd,,,13.4,isd_lite,27.8,dwd_mosmix,1022.3,isd_lite,,,,
+2022,8,6,18.7,ghcnd,10.5,ghcnd,24.8,ghcnd,45,isd_lite,0.0,ghcnd,,,7.8,isd_lite metar,20.4,dwd_mosmix,1028.3,isd_lite,,,0,isd_lite
+2022,8,7,20.8,ghcnd,12.6,ghcnd,27.6,ghcnd,46,isd_lite,0.0,ghcnd,,,6.2,isd_lite,22.2,dwd_mosmix,1025.9,isd_lite,,,0,isd_lite
+2022,8,8,21.9,ghcnd,15.8,ghcnd,29.7,ghcnd,52,isd_lite,0.0,ghcnd,,,9.6,isd_lite metar,22.2,dwd_mosmix,1026.4,isd_lite dwd_poi,,,,
+2022,8,9,21.6,ghcnd,15.6,ghcnd,29.1,ghcnd,60,isd_lite,0.0,ghcnd,,,11.1,isd_lite,25.9,dwd_mosmix,1028.5,isd_lite dwd_poi,,,0,isd_lite dwd_mosmix
+2022,8,10,21.4,ghcnd,15.0,ghcnd,30.1,isd_lite dwd_poi,56,isd_lite dwd_poi,0.0,ghcnd,,,11.7,isd_lite dwd_poi metar,29.6,dwd_mosmix,1025.6,isd_lite dwd_poi,773,dwd_mosmix,0,isd_lite dwd_mosmix
+2022,8,11,24.6,ghcnd,15.7,ghcnd,33.3,ghcnd,50,isd_lite,0.0,ghcnd,,,10.2,isd_lite,29.6,dwd_mosmix,1021.5,isd_lite dwd_poi,760,dwd_mosmix,0,isd_lite dwd_mosmix
+2022,8,12,25.2,ghcnd,17.6,ghcnd,33.9,ghcnd,43,isd_lite,0.0,ghcnd,,,12.0,isd_lite,50.0,dwd_mosmix dwd_poi,1018.1,isd_lite dwd_poi,735,dwd_mosmix,0,isd_lite dwd_mosmix
+2022,8,13,25.9,ghcnd,18.2,ghcnd,34.2,ghcnd,43,isd_lite,0.0,ghcnd,,,10.1,isd_lite,27.8,dwd_mosmix,1014.0,isd_lite dwd_poi,711,dwd_mosmix,0,isd_lite dwd_mosmix
+2022,8,14,25.9,ghcnd,18.2,ghcnd,33.1,ghcnd,40,isd_lite,0.0,ghcnd,,,9.9,isd_lite,27.8,dwd_mosmix,1007.0,isd_lite dwd_poi,525,dwd_mosmix,2,isd_lite dwd_mosmix
+2022,8,15,23.6,ghcnd,18.1,ghcnd,29.5,ghcnd,51,isd_lite,0.0,ghcnd,,,11.3,isd_lite metar,27.8,dwd_mosmix,1003.0,isd_lite dwd_poi,306,dwd_mosmix,5,dwd_mosmix isd_lite
+2022,8,16,20.2,ghcnd,18.4,isd_lite metar,23.6,ghcnd,75,isd_lite metar,0.0,ghcnd,,,9.1,isd_lite metar,20.4,dwd_mosmix,1007.3,isd_lite metar,61,dwd_mosmix,8,dwd_mosmix
+2022,8,17,19.2,ghcnd,16.7,ghcnd,24.2,isd_lite,88,isd_lite,13.5,ghcnd,,,9.7,isd_lite metar,29.6,dwd_mosmix,1011.7,isd_lite,46,dwd_mosmix,6,dwd_mosmix isd_lite
+2022,8,18,21.1,ghcnd,17.5,ghcnd,27.8,ghcnd,72,isd_lite,14.0,ghcnd,,,12.9,isd_lite metar,33.3,dwd_mosmix,1014.0,isd_lite dwd_poi,290,dwd_mosmix,6,dwd_mosmix
+2022,8,19,20.6,ghcnd,18.0,isd_lite,25.2,ghcnd,62,isd_lite,0.0,ghcnd,,,16.8,isd_lite metar,46.0,dwd_mosmix dwd_poi,1014.6,isd_lite,599,dwd_mosmix,4,dwd_mosmix isd_lite
+2022,8,20,18.9,ghcnd,13.3,isd_lite,26.0,ghcnd,64,isd_lite,0.0,ghcnd,,,17.1,isd_lite,37.0,dwd_mosmix,1017.3,isd_lite dwd_poi,408,dwd_mosmix,2,isd_lite dwd_mosmix
+2022,8,21,18.9,ghcnd,14.8,isd_lite,25.4,ghcnd,66,isd_lite,0.0,ghcnd,,,10.6,isd_lite,25.9,dwd_mosmix,1015.8,isd_lite,261,dwd_mosmix,4,dwd_mosmix isd_lite
+2022,8,22,18.6,ghcnd,14.0,ghcnd,23.4,ghcnd,75,isd_lite,0.0,ghcnd,,,11.8,isd_lite metar,29.6,dwd_mosmix,1014.0,isd_lite,174,dwd_mosmix,4,dwd_mosmix isd_lite
+2022,8,23,20.9,ghcnd,17.8,ghcnd,25.6,isd_lite,80,isd_lite,0.0,ghcnd,,,14.0,isd_lite metar,31.5,dwd_mosmix,1013.9,isd_lite,195,dwd_mosmix,6,dwd_mosmix
+2022,8,24,23.4,ghcnd,20.0,ghcnd,29.1,ghcnd,67,isd_lite,0.0,ghcnd,,,14.4,isd_lite,31.5,dwd_mosmix,1016.2,isd_lite,286,dwd_mosmix,5,dwd_mosmix
+2022,8,25,19.1,ghcnd,16.3,isd_lite,21.7,isd_lite,85,isd_lite,10.7,ghcnd,,,7.2,isd_lite,20.4,dwd_mosmix,1017.4,isd_lite,81,dwd_mosmix,6,dwd_mosmix
+2022,8,26,18.6,ghcnd,11.3,ghcnd,25.2,ghcnd,70,isd_lite,16.5,ghcnd,,,5.5,isd_lite,18.5,dwd_mosmix,1019.3,isd_lite,426,dwd_mosmix,3,dwd_mosmix isd_lite
+2022,8,27,19.9,ghcnd,15.7,ghcnd,25.3,ghcnd,64,isd_lite,0.0,ghcnd,,,8.2,isd_lite,24.1,dwd_mosmix,1018.9,isd_lite,423,dwd_mosmix,3,dwd_mosmix isd_lite
+2022,8,28,18.8,ghcnd,13.8,ghcnd,24.4,ghcnd,66,isd_lite,0.0,ghcnd,,,11.7,isd_lite,27.8,dwd_mosmix,1021.7,isd_lite,329,dwd_mosmix,4,dwd_mosmix isd_lite
+2022,8,29,18.6,ghcnd,15.6,isd_lite,23.3,ghcnd,65,isd_lite,0.0,ghcnd,,,12.0,isd_lite,27.8,dwd_mosmix,1022.8,isd_lite,300,dwd_mosmix,5,dwd_mosmix
+2022,8,30,18.7,ghcnd,13.5,ghcnd,24.4,ghcnd,67,isd_lite,0.0,ghcnd,,,13.8,isd_lite,29.6,dwd_mosmix,1023.0,isd_lite,116,dwd_mosmix,5,dwd_mosmix isd_lite
+2022,8,31,18.8,ghcnd,13.8,ghcnd,24.2,isd_lite,62,isd_lite,0.0,ghcnd,,,14.7,isd_lite metar,40.0,dwd_mosmix dwd_poi,1023.6,isd_lite metar,361,dwd_mosmix,3,isd_lite dwd_mosmix dwd_poi
+2022,9,1,18.8,ghcnd,15.0,isd_lite,23.7,ghcnd,70,isd_lite,2.0,ghcnd,,,13.3,isd_lite,35.0,dwd_poi,1019.4,isd_lite dwd_poi,138,dwd_mosmix,7,isd_lite dwd_poi
+2022,9,2,19.4,ghcnd,16.3,isd_lite,24.2,ghcnd,78,isd_lite,2.0,ghcnd,,,9.4,isd_lite,23.0,dwd_poi,1012.8,isd_lite,82,dwd_mosmix,8,isd_lite
+2022,9,3,18.7,ghcnd,15.0,ghcnd,23.7,ghcnd,78,isd_lite,0.0,ghcnd,,,10.8,isd_lite,44.0,dwd_poi,1009.3,isd_lite dwd_poi,185,dwd_mosmix,5,isd_lite dwd_poi
+2022,9,4,19.8,ghcnd,15.8,ghcnd,24.6,ghcnd,74,isd_lite,8.9,ghcnd,,,15.8,isd_lite,34.0,dwd_poi,1014.2,isd_lite,57,dwd_mosmix,7,isd_lite
+2022,9,5,19.2,ghcnd,14.5,ghcnd,22.8,ghcnd,79,isd_lite,2.5,ghcnd,,,11.9,isd_lite,47.0,dwd_poi,1015.1,isd_lite,138,dwd_mosmix,5,isd_lite dwd_poi
+2022,9,6,17.6,ghcnd,14.9,isd_lite,22.2,ghcnd,89,isd_lite,8.9,ghcnd,,,12.6,isd_lite,41.0,dwd_poi,1011.7,isd_lite,52,dwd_mosmix,6,isd_lite dwd_poi
+2022,9,7,17.2,ghcnd,14.0,ghcnd,21.3,ghcnd,86,isd_lite,19.1,ghcnd,,,14.7,isd_lite,37.0,dwd_poi,1008.5,isd_lite,175,dwd_mosmix,5,isd_lite dwd_poi
+2022,9,8,15.7,ghcnd,13.0,ghcnd,20.1,ghcnd,92,isd_lite,7.9,ghcnd,,,12.0,isd_lite,39.0,dwd_poi,1004.2,isd_lite,77,dwd_mosmix,8,isd_lite
+2022,9,9,16.7,ghcnd,14.9,isd_lite,22.1,ghcnd,85,isd_lite,7.9,ghcnd,0,dwd_poi,12.2,isd_lite,35.0,dwd_poi,1005.9,isd_lite,113,dwd_mosmix,8,isd_lite
+2022,9,10,16.9,ghcnd,12.4,ghcnd,22.5,ghcnd,83,isd_lite,6.9,ghcnd,0,dwd_poi,7.6,isd_lite,24.0,dwd_poi,1015.1,isd_lite,171,dwd_mosmix,4,isd_lite dwd_poi
+2022,9,11,17.3,ghcnd,12.4,ghcnd,23.4,ghcnd,83,isd_lite,0.0,ghcnd,0,dwd_poi,7.7,isd_lite,31.0,dwd_poi,1018.0,isd_lite,221,dwd_mosmix,4,isd_lite dwd_poi
+2022,9,12,20.1,ghcnd,14.8,ghcnd,26.2,ghcnd,75,isd_lite,0.0,ghcnd,0,dwd_poi,8.4,isd_lite,27.0,dwd_poi,1012.0,isd_lite,161,dwd_mosmix,7,isd_lite dwd_poi
+2022,9,13,17.4,ghcnd,15.9,isd_lite,23.0,ghcnd,82,isd_lite,0.0,ghcnd,0,dwd_poi,7.4,isd_lite,24.0,dwd_poi,1010.6,isd_lite,21,dwd_mosmix,8,isd_lite
+2022,9,14,17.0,ghcnd,14.4,isd_lite,22.0,ghcnd,78,isd_lite,5.8,ghcnd,0,dwd_poi,7.7,isd_lite,24.0,dwd_poi,1007.6,isd_lite dwd_poi,274,dwd_mosmix,5,isd_lite dwd_poi
+2022,9,15,15.3,ghcnd,12.6,ghcnd,19.9,ghcnd,69,isd_lite,0.0,ghcnd,0,dwd_poi,8.0,isd_lite,26.0,dwd_poi,1012.6,isd_lite,188,dwd_mosmix,8,isd_lite dwd_poi
+2022,9,16,13.1,ghcnd,9.9,isd_lite,17.7,ghcnd,60,isd_lite,0.0,ghcnd,0,dwd_poi,11.1,isd_lite,37.0,dwd_poi,1017.9,isd_lite,496,dwd_mosmix,4,isd_lite dwd_poi
+2022,9,17,12.2,ghcnd,6.0,ghcnd,17.6,ghcnd,57,isd_lite,0.0,ghcnd,0,dwd_poi,10.6,isd_lite,33.0,dwd_poi,1022.5,isd_lite,630,dwd_mosmix,0,dwd_poi isd_lite
+2022,9,18,13.2,ghcnd,7.7,ghcnd,18.0,ghcnd,67,isd_lite,0.0,ghcnd,0,dwd_poi,12.3,isd_lite,33.0,dwd_poi,1021.5,isd_lite dwd_poi,232,dwd_mosmix,6,isd_lite dwd_poi
+2022,9,19,14.2,ghcnd,11.6,ghcnd,18.6,ghcnd,72,isd_lite,0.0,ghcnd,0,dwd_poi,5.6,isd_lite,22.0,dwd_poi,1024.5,isd_lite,135,dwd_mosmix,8,isd_lite
+2022,9,20,14.8,ghcnd,8.8,ghcnd,19.8,ghcnd,73,isd_lite,0.0,ghcnd,0,dwd_poi,5.1,isd_lite,17.0,dwd_poi,1026.1,isd_lite,251,dwd_mosmix,5,isd_lite dwd_poi
+2022,9,21,16.4,ghcnd,13.6,ghcnd,21.2,ghcnd,66,isd_lite,0.0,ghcnd,0,dwd_poi,6.2,isd_lite,23.0,dwd_poi,1025.7,isd_lite dwd_poi,303,dwd_mosmix,8,isd_lite
+2022,9,22,15.1,ghcnd,9.6,ghcnd,20.7,ghcnd,76,isd_lite,0.0,ghcnd,0,dwd_poi,10.6,isd_lite,32.0,dwd_poi,1020.2,isd_lite,275,dwd_mosmix,4,isd_lite dwd_poi
+2022,9,23,15.7,ghcnd,14.5,isd_lite,18.9,ghcnd,81,isd_lite,2.5,ghcnd,0,dwd_poi,8.9,isd_lite,30.0,dwd_poi,1015.2,isd_lite,93,dwd_mosmix,7,isd_lite
+2022,9,24,13.6,ghcnd,9.0,ghcnd,18.9,ghcnd,74,isd_lite,0.5,ghcnd,0,dwd_poi,10.3,isd_lite,33.0,dwd_poi,1016.9,isd_lite,350,dwd_mosmix,3,isd_lite dwd_poi
+2022,9,25,12.6,ghcnd,8.9,ghcnd,16.7,ghcnd,67,isd_lite,0.0,ghcnd,0,dwd_poi,11.3,isd_lite,30.0,dwd_poi,1018.4,isd_lite,379,dwd_mosmix,4,isd_lite dwd_poi
+2022,9,26,12.8,ghcnd,11.0,isd_lite,15.7,ghcnd,72,isd_lite,1.0,ghcnd,0,dwd_poi,19.0,isd_lite,43.0,dwd_poi,1003.6,isd_lite,257,dwd_mosmix,8,isd_lite
+2022,9,27,10.8,ghcnd,8.8,isd_lite,15.0,ghcnd,77,isd_lite,0.5,ghcnd,0,dwd_poi,15.4,isd_lite,42.0,dwd_poi,1001.8,isd_lite,174,dwd_mosmix,6,isd_lite dwd_poi
+2022,9,28,10.2,ghcnd,5.3,isd_lite metar,15.6,ghcnd,73,isd_lite metar,1.5,ghcnd,,,9.9,isd_lite metar,30.0,dwd_poi dwd_mosmix,1000.3,isd_lite dwd_poi metar,364,dwd_mosmix,4,isd_lite dwd_poi dwd_mosmix
+2022,9,29,10.9,ghcnd,6.0,ghcnd,16.9,ghcnd,72,isd_lite,0.0,ghcnd,0,dwd_poi,6.1,isd_lite,21.0,dwd_poi,1003.7,isd_lite,268,dwd_mosmix,5,isd_lite dwd_poi
+2022,9,30,11.9,ghcnd,7.5,ghcnd,16.7,ghcnd,88,isd_lite,0.0,ghcnd,0,dwd_poi,16.3,isd_lite,50.0,dwd_poi,1005.9,isd_lite,56,dwd_mosmix,7,isd_lite dwd_poi
+2022,10,1,15.4,ghcnd,11.8,ghcnd,19.5,ghcnd,77,isd_lite,8.1,ghcnd,0,dwd_poi,20.1,isd_lite,51.0,dwd_poi,1006.9,isd_lite,397,dwd_mosmix,5,isd_lite dwd_poi
+2022,10,2,14.8,ghcnd,11.0,isd_lite,18.6,ghcnd,75,isd_lite,0.3,ghcnd,0,dwd_poi,9.9,isd_lite,26.0,dwd_poi,1020.2,isd_lite,244,dwd_mosmix,5,isd_lite dwd_poi
+2022,10,3,12.6,ghcnd,7.0,ghcnd,18.4,ghcnd,79,isd_lite,0.0,ghcnd,0,dwd_poi,8.2,isd_lite,30.0,dwd_poi,1025.6,isd_lite,132,dwd_mosmix,6,isd_lite dwd_poi
+2022,10,4,15.6,ghcnd,13.3,ghcnd,18.3,ghcnd,83,isd_lite,0.0,ghcnd,0,dwd_poi,16.8,isd_lite,42.0,dwd_poi,1017.2,isd_lite,94,dwd_mosmix,8,isd_lite
+2022,10,5,15.7,ghcnd,11.5,isd_lite,18.6,isd_lite,76,isd_lite,0.0,ghcnd,0,dwd_poi,27.6,isd_lite,66.0,dwd_poi,1012.4,isd_lite,48,dwd_mosmix,7,isd_lite dwd_poi
+2022,10,6,13.1,ghcnd,7.7,ghcnd,19.2,ghcnd,76,isd_lite,1.3,ghcnd,0,dwd_poi,17.8,isd_lite,42.0,dwd_poi,1027.0,isd_lite,377,dwd_mosmix,1,dwd_poi isd_lite
+2022,10,7,14.6,ghcnd,11.6,isd_lite,19.5,ghcnd,82,isd_lite,0.0,ghcnd,0,dwd_poi,21.8,isd_lite,53.0,dwd_poi,1020.0,isd_lite,224,dwd_mosmix,4,isd_lite dwd_poi
+2022,10,8,11.7,ghcnd,6.7,ghcnd,17.2,ghcnd,76,isd_lite,2.3,ghcnd,0,dwd_poi,10.8,isd_lite,25.0,dwd_poi,1022.9,isd_lite,510,dwd_mosmix,0,dwd_poi isd_lite
+2022,10,9,11.2,ghcnd,5.8,isd_lite,18.3,ghcnd,75,isd_lite,0.0,ghcnd,0,dwd_poi,12.1,isd_lite,36.0,dwd_poi,1018.1,isd_lite,474,dwd_mosmix,2,dwd_poi isd_lite
+2022,10,10,12.2,ghcnd,9.5,isd_lite,16.1,ghcnd,73,isd_lite,0.8,ghcnd,0,dwd_poi,8.8,isd_lite,41.0,dwd_poi,1017.7,isd_lite,389,dwd_mosmix,4,isd_lite dwd_poi
+2022,10,11,9.6,ghcnd,4.6,isd_lite,16.5,ghcnd,72,isd_lite,2.5,ghcnd,0,dwd_poi,4.0,isd_lite,18.0,dwd_poi,1026.8,isd_lite,499,dwd_mosmix,1,dwd_poi isd_lite
+2022,10,12,11.7,ghcnd,5.0,ghcnd,17.8,ghcnd,81,isd_lite,0.0,ghcnd,0,dwd_poi,10.5,isd_lite,33.0,dwd_poi,1021.0,isd_lite,114,dwd_mosmix,7,isd_lite dwd_poi
+2022,10,13,13.9,ghcnd,11.3,ghcnd,17.8,ghcnd,89,isd_lite dwd_poi,3.6,ghcnd,0,dwd_poi,5.0,isd_lite dwd_poi,21.0,dwd_poi,1015.8,isd_lite dwd_poi,229,dwd_mosmix,6,isd_lite dwd_poi
+2022,10,14,12.6,ghcnd,9.3,ghcnd,16.3,ghcnd,91,isd_lite dwd_poi,0.0,ghcnd,0,dwd_poi,9.3,isd_lite dwd_poi,28.0,dwd_poi,1010.3,isd_lite dwd_poi,10,dwd_mosmix,6,isd_lite dwd_poi
+2022,10,15,12.4,ghcnd,7.7,ghcnd,17.8,ghcnd,83,isd_lite,0.5,ghcnd,0,dwd_poi,17.3,isd_lite,50.0,dwd_poi,1003.9,isd_lite,306,dwd_mosmix,5,isd_lite dwd_poi
+2022,10,16,13.5,ghcnd,10.4,ghcnd,16.7,ghcnd,78,isd_lite dwd_poi,0.3,ghcnd,0,dwd_poi,16.3,isd_lite dwd_poi,37.0,dwd_poi,1009.7,isd_lite dwd_poi,308,dwd_mosmix,4,isd_lite dwd_poi
+2022,10,17,16.2,ghcnd,11.7,isd_lite dwd_poi,19.3,ghcnd,78,isd_lite dwd_poi,5.8,ghcnd,0,dwd_poi,16.5,isd_lite dwd_poi,37.0,dwd_poi,1016.6,isd_lite dwd_poi,221,dwd_mosmix,6,isd_lite dwd_poi
+2022,10,18,12.1,ghcnd,6.0,ghcnd,18.0,ghcnd,80,isd_lite dwd_poi,0.0,ghcnd,0,dwd_poi,7.7,isd_lite dwd_poi,27.0,dwd_poi,1027.3,isd_lite dwd_poi,471,dwd_mosmix,2,dwd_poi isd_lite
+2022,10,19,14.1,ghcnd,11.5,isd_lite,17.2,ghcnd,83,isd_lite,0.0,ghcnd,0,dwd_poi,20.0,isd_lite,49.0,dwd_poi,1019.9,isd_lite,118,dwd_mosmix,4,isd_lite dwd_poi
+2022,10,20,14.7,ghcnd,11.8,ghcnd,17.8,ghcnd,91,isd_lite dwd_poi,0.3,ghcnd,0,dwd_poi,9.2,isd_lite dwd_poi,34.0,dwd_poi,1007.1,isd_lite dwd_poi,92,dwd_mosmix,6,isd_lite dwd_poi dwd_mosmix
+2022,10,21,15.1,ghcnd,9.5,ghcnd,18.2,ghcnd,90,isd_lite dwd_poi,11.9,ghcnd,0,dwd_poi,17.2,isd_lite dwd_poi,51.0,dwd_poi,1001.7,isd_lite dwd_poi,75,dwd_mosmix,7,isd_lite dwd_poi dwd_mosmix
+2022,10,22,14.7,ghcnd,12.3,isd_lite,18.6,ghcnd,86,isd_lite,9.7,ghcnd,0,dwd_poi,15.8,isd_lite,37.0,dwd_poi,1008.5,isd_lite,123,dwd_mosmix,6,isd_lite
+2022,10,23,14.9,ghcnd,12.7,isd_lite,19.4,ghcnd,90,isd_lite,2.0,ghcnd,0,dwd_poi,12.7,isd_lite,82.0,dwd_poi,1001.5,isd_lite,44,dwd_mosmix,8,isd_lite
+2022,10,24,14.2,ghcnd,11.9,ghcnd,18.7,ghcnd,83,isd_lite,0.0,ghcnd,,,21.4,isd_lite,63.0,dwd_poi dwd_mosmix,1002.1,isd_lite metar,219,dwd_mosmix,6,isd_lite dwd_mosmix dwd_poi
+2022,10,25,14.0,ghcnd,10.6,ghcnd,17.8,ghcnd,87,isd_lite,3.0,ghcnd,0,dwd_poi,13.6,isd_lite,32.0,dwd_poi,1010.9,isd_lite,161,dwd_mosmix,4,isd_lite dwd_poi
+2022,10,26,16.0,ghcnd,14.0,isd_lite,19.1,ghcnd,80,isd_lite,0.0,ghcnd,0,dwd_poi,20.5,isd_lite,58.0,dwd_poi,1010.6,isd_lite,176,dwd_mosmix,4,isd_lite dwd_poi
+2022,10,27,16.2,ghcnd,11.9,ghcnd,20.8,ghcnd,87,isd_lite,2.3,ghcnd,0,dwd_poi,14.0,isd_lite,37.0,dwd_poi,1014.1,isd_lite,98,dwd_mosmix,5,isd_lite dwd_poi
+2022,10,28,15.3,ghcnd,12.2,isd_lite,18.7,isd_lite,81,isd_lite,0.3,ghcnd,0,dwd_poi,14.6,isd_lite,42.0,dwd_poi,1014.9,isd_lite dwd_poi,174,dwd_mosmix,4,isd_lite dwd_poi
+2022,10,29,16.2,ghcnd,10.6,ghcnd,21.8,ghcnd,86,isd_lite,1.3,ghcnd,0,dwd_poi,12.5,isd_lite,34.0,dwd_poi,1013.9,isd_lite,93,dwd_mosmix,7,isd_lite dwd_poi
+2022,10,30,14.6,ghcnd,12.3,isd_lite,18.3,ghcnd,86,isd_lite,0.0,ghcnd,0,dwd_poi,15.0,isd_lite,41.0,dwd_poi,1014.6,isd_lite,70,dwd_mosmix,5,isd_lite dwd_poi
+2022,10,31,13.8,ghcnd,9.9,ghcnd,17.5,ghcnd,89,isd_lite,0.8,ghcnd,0,dwd_poi,15.1,isd_lite,39.0,dwd_poi,1010.6,isd_lite,199,dwd_mosmix,5,isd_lite dwd_poi
+2022,11,1,12.7,ghcnd,9.6,isd_lite,16.1,ghcnd,81,isd_lite,7.6,ghcnd,0,dwd_poi,29.6,isd_lite,95.0,dwd_poi,1005.7,isd_lite,117,dwd_mosmix,6,isd_lite dwd_poi
+2022,11,2,12.1,ghcnd,8.0,ghcnd,15.2,ghcnd,78,isd_lite,4.1,ghcnd,0,dwd_poi,24.3,isd_lite,64.0,dwd_poi,1012.7,isd_lite,189,dwd_mosmix,4,isd_lite dwd_poi
+2022,11,3,10.5,ghcnd,7.5,isd_lite,15.2,ghcnd,90,isd_lite,30.5,ghcnd,0,dwd_poi,10.8,isd_lite,37.0,dwd_poi,1000.9,isd_lite,82,dwd_mosmix,7,isd_lite dwd_poi
+2022,11,4,9.1,ghcnd,6.2,isd_lite,12.8,ghcnd,82,isd_lite,6.1,ghcnd,,,11.4,isd_lite,36.0,dwd_poi,1010.5,isd_lite,351,dwd_mosmix,3,isd_lite dwd_poi dwd_mosmix
+2022,11,5,10.4,ghcnd,5.7,ghcnd,13.6,isd_lite,92,isd_lite,0.0,ghcnd,,,13.9,isd_lite,39.0,dwd_poi,1013.4,isd_lite,0,dwd_mosmix,8,isd_lite
+2022,11,6,12.4,ghcnd,10.3,isd_lite,14.1,ghcnd,92,isd_lite,4.8,ghcnd,,,16.2,isd_lite,47.0,dwd_poi,1003.2,isd_lite,25,dwd_mosmix,6,isd_lite dwd_poi
+2022,11,7,13.3,ghcnd,9.5,ghcnd,15.1,ghcnd,86,isd_lite,19.1,ghcnd,,,19.8,isd_lite,56.0,dwd_poi,1003.3,isd_lite,1,dwd_mosmix,7,isd_lite dwd_poi
+2022,11,8,13.1,ghcnd,10.9,ghcnd,15.3,ghcnd,81,isd_lite,2.3,ghcnd,,,24.0,isd_lite,60.0,dwd_poi,997.6,isd_lite dwd_poi,90,dwd_mosmix,6,isd_lite dwd_poi
+2022,11,9,11.7,ghcnd,10.0,isd_lite,15.0,ghcnd,81,isd_lite,6.4,ghcnd,,,20.2,isd_lite,48.0,dwd_poi,1006.7,isd_lite,200,dwd_mosmix,5,isd_lite dwd_poi
+2022,11,10,13.0,ghcnd,9.3,ghcnd,15.2,isd_lite,80,isd_lite,0.0,ghcnd,,,19.9,isd_lite,51.0,dwd_poi,1020.0,isd_lite,70,dwd_mosmix,6,isd_lite dwd_poi
+2022,11,11,14.4,ghcnd,11.8,isd_lite,16.5,ghcnd,79,isd_lite,0.0,ghcnd,,,16.9,isd_lite,41.0,dwd_poi,1025.7,isd_lite,127,dwd_mosmix,8,isd_lite
+2022,11,12,12.0,ghcnd,8.8,ghcnd,16.9,isd_lite,91,isd_lite,0.0,ghcnd,,,10.2,isd_lite,22.0,dwd_poi,1026.5,isd_lite,275,dwd_mosmix,4,isd_lite dwd_poi
+2022,11,13,11.7,ghcnd,9.1,isd_lite,14.4,ghcnd,95,isd_lite,0.0,ghcnd,,,9.4,isd_lite,23.0,dwd_poi,1019.4,isd_lite,288,dwd_mosmix,6,isd_lite dwd_poi
+2022,11,14,11.0,ghcnd,7.4,ghcnd,14.0,ghcnd,96,isd_lite,0.3,ghcnd,,,7.7,isd_lite,31.0,dwd_poi,1008.4,isd_lite,43,dwd_mosmix,7,isd_lite dwd_poi
+2022,11,15,11.1,ghcnd,8.3,isd_lite,14.7,ghcnd,88,isd_lite,0.8,ghcnd,,,18.6,isd_lite,44.0,dwd_poi,995.9,isd_lite,44,dwd_mosmix,6,isd_lite dwd_poi
+2022,11,16,9.7,ghcnd,7.1,ghcnd,12.7,ghcnd,90,isd_lite,0.0,ghcnd,,,15.5,isd_lite,43.0,dwd_poi,988.4,isd_lite dwd_poi,83,dwd_mosmix,6,isd_lite dwd_poi
+2022,11,17,9.9,ghcnd,8.6,ghcnd,11.8,isd_lite,84,isd_lite,16.5,ghcnd,,,26.9,isd_lite,53.0,dwd_poi,983.7,isd_lite,61,dwd_mosmix,7,isd_lite
+2022,11,18,9.7,ghcnd,7.1,ghcnd,12.7,ghcnd,75,isd_lite,1.5,ghcnd,,,19.3,isd_lite,41.0,dwd_poi,1000.9,isd_lite,193,dwd_mosmix,6,isd_lite dwd_poi
+2022,11,19,8.2,ghcnd,4.0,isd_lite metar,10.8,ghcnd,79,isd_lite metar,0.0,ghcnd,,,10.2,isd_lite,25.0,dwd_poi,1012.3,isd_lite metar,116,dwd_mosmix,7,isd_lite dwd_poi
+2022,11,20,7.6,ghcnd,4.0,ghcnd,11.4,ghcnd,87,isd_lite,1.3,ghcnd,,,13.3,isd_lite,41.0,dwd_poi,1008.4,isd_lite,172,dwd_mosmix,5,isd_lite dwd_poi
+2022,11,21,6.7,ghcnd,3.7,isd_lite,9.2,ghcnd,89,isd_lite,4.8,ghcnd,,,19.7,isd_lite,65.0,dwd_poi,993.9,isd_lite,4,dwd_mosmix,7,isd_lite dwd_poi
+2022,11,22,6.7,ghcnd,5.2,isd_lite,10.8,ghcnd,83,isd_lite,5.8,ghcnd,,,15.2,isd_lite,40.0,dwd_poi,988.9,isd_lite,141,dwd_mosmix,4,isd_lite dwd_poi
+2022,11,23,8.8,ghcnd,2.6,ghcnd,12.6,ghcnd,82,isd_lite,0.3,ghcnd,,,19.9,isd_lite,61.0,dwd_poi,992.0,isd_lite dwd_poi,164,dwd_mosmix,4,isd_lite dwd_poi
+2022,11,24,9.4,ghcnd,5.9,ghcnd,13.2,ghcnd,83,isd_lite,2.5,ghcnd,,,18.5,isd_lite,60.0,dwd_poi,1002.5,isd_lite dwd_poi,50,dwd_mosmix,4,isd_lite dwd_poi
+2022,11,25,9.4,ghcnd,7.5,isd_lite,12.5,ghcnd,80,isd_lite,1.5,ghcnd,,,15.7,isd_lite,31.0,dwd_poi,1015.0,isd_lite,304,dwd_mosmix,1,dwd_poi isd_lite
+2022,11,26,10.4,ghcnd,7.5,ghcnd,12.4,ghcnd,85,isd_lite dwd_poi,0.0,ghcnd,,,17.1,isd_lite dwd_poi,49.0,dwd_poi,1022.5,isd_lite dwd_poi,34,dwd_mosmix,7,isd_lite dwd_poi
+2022,11,27,11.6,ghcnd,9.5,isd_lite,13.4,ghcnd,94,isd_lite,3.0,ghcnd,,,14.6,isd_lite,51.0,dwd_poi,1012.2,isd_lite dwd_poi,22,dwd_mosmix,8,isd_lite dwd_poi
+2022,11,28,8.1,ghcnd,4.4,ghcnd,11.9,ghcnd,92,isd_lite,1.3,ghcnd,,,6.6,isd_lite,26.0,dwd_poi,1009.4,isd_lite dwd_poi,108,dwd_mosmix,4,isd_lite dwd_poi
+2022,11,29,6.3,ghcnd,4.3,ghcnd,8.2,ghcnd,94,isd_lite dwd_poi,0.5,ghcnd,,,5.6,isd_lite dwd_poi,16.0,dwd_poi,1020.1,isd_lite dwd_poi,6,dwd_mosmix,8,isd_lite dwd_poi
+2022,11,30,7.1,ghcnd,4.0,ghcnd,9.7,isd_lite dwd_poi,92,isd_lite dwd_poi,0.0,ghcnd,,,5.0,isd_lite dwd_poi,17.0,dwd_poi,1025.5,isd_lite dwd_poi,87,dwd_mosmix,5,isd_lite dwd_poi
+2022,12,1,5.2,ghcnd,3.7,ghcnd,7.2,ghcnd,96,isd_lite,0.0,ghcnd,,,5.9,isd_lite,17.0,dwd_poi dwd_mosmix,1029.1,isd_lite metar dwd_poi,72,dwd_mosmix,8,isd_lite dwd_mosmix dwd_poi
+2022,12,2,5.5,ghcnd,3.9,ghcnd,7.6,ghcnd,90,isd_lite dwd_poi,0.0,ghcnd,,,9.8,isd_lite dwd_poi,36.0,dwd_poi,1025.8,isd_lite dwd_poi,58,dwd_mosmix,7,isd_lite dwd_poi
+2022,12,3,6.1,ghcnd,5.0,isd_lite,7.7,ghcnd,77,isd_lite,0.3,ghcnd,,,16.5,isd_lite,39.0,dwd_poi,1020.6,isd_lite dwd_poi,7,dwd_mosmix,8,isd_lite dwd_poi
+2022,12,4,4.7,ghcnd,3.9,ghcnd,6.5,ghcnd,82,isd_lite,0.0,ghcnd,,,13.6,isd_lite,36.0,dwd_poi,1017.1,isd_lite,0,dwd_mosmix,8,isd_lite
+2022,12,5,6.0,ghcnd,3.8,ghcnd,8.3,ghcnd,86,isd_lite dwd_poi,0.3,ghcnd,,,11.0,isd_lite dwd_poi,28.0,dwd_poi,1022.1,isd_lite dwd_poi,12,dwd_mosmix,8,isd_lite dwd_poi
+2022,12,6,4.8,ghcnd,2.9,ghcnd,7.4,ghcnd,84,isd_lite,0.0,ghcnd,,,8.2,isd_lite,24.0,dwd_poi,1024.0,isd_lite dwd_poi,169,dwd_mosmix,5,isd_lite dwd_poi
+2022,12,7,2.7,ghcnd,-0.3,isd_lite,6.4,ghcnd,86,isd_lite,0.0,ghcnd,,,6.9,isd_lite,19.0,dwd_poi,1021.2,isd_lite dwd_poi,214,dwd_mosmix,3,isd_lite dwd_poi
+2022,12,8,0.1,ghcnd,-3.2,ghcnd,4.0,ghcnd,85,isd_lite dwd_poi,0.0,ghcnd,,,6.0,isd_lite dwd_poi,16.0,dwd_poi,1011.9,isd_lite dwd_poi,299,dwd_mosmix,0,dwd_poi
+2022,12,9,0.2,ghcnd,-3.7,ghcnd,3.6,isd_lite,88,isd_lite,0.5,ghcnd,,,5.8,isd_lite,18.0,dwd_poi,1008.9,isd_lite dwd_poi,274,dwd_mosmix,4,isd_lite dwd_poi
+2022,12,10,-0.7,ghcnd,-4.3,ghcnd,5.0,ghcnd,89,isd_lite,0.0,ghcnd,,,4.8,isd_lite,15.0,dwd_poi,1010.0,isd_lite dwd_poi,237,dwd_mosmix,1,dwd_poi isd_lite
+2022,12,11,-1.7,ghcnd,-3.8,isd_lite,1.3,ghcnd,96,isd_lite,0.0,ghcnd,,,4.9,isd_lite,22.0,dwd_poi,1008.0,isd_lite,23,dwd_mosmix,8,isd_lite
+2022,12,12,0.0,ghcnd,-1.0,isd_lite,1.4,ghcnd,94,isd_lite,0.0,ghcnd,,,7.6,isd_lite,21.0,dwd_poi,1008.8,isd_lite dwd_poi,14,dwd_mosmix,7,isd_lite dwd_poi
+2022,12,13,-0.5,ghcnd,-1.8,isd_lite,1.7,ghcnd,84,isd_lite,0.3,ghcnd,,,8.8,isd_lite,22.0,dwd_poi,1007.4,isd_lite dwd_poi,32,dwd_mosmix,5,isd_lite dwd_poi
+2022,12,14,-0.7,ghcnd,-2.1,ghcnd,1.3,ghcnd,83,isd_lite,0.0,ghcnd,,,9.5,isd_lite,29.0,dwd_poi,1006.2,isd_lite dwd_poi,153,dwd_mosmix,4,isd_lite dwd_poi
+2022,12,15,-1.8,ghcnd,-5.4,isd_lite dwd_poi,2.2,ghcnd,82,isd_lite dwd_poi,0.0,ghcnd,,,5.2,isd_lite dwd_poi,16.0,dwd_poi,1011.6,isd_lite dwd_poi,336,dwd_mosmix,0,dwd_poi isd_lite
+2022,12,16,-1.4,ghcnd,-3.4,isd_lite dwd_poi,3.2,ghcnd,88,isd_lite dwd_poi,0.0,ghcnd,1,ghcnd,4.7,isd_lite dwd_poi,17.0,dwd_poi,1018.4,isd_lite dwd_poi,300,dwd_mosmix,1,dwd_poi isd_lite
+2022,12,17,-0.8,ghcnd,-5.4,ghcnd,5.0,ghcnd,88,isd_lite,0.0,ghcnd,1,ghcnd,7.5,isd_lite,24.0,dwd_poi,1022.3,isd_lite,49,dwd_mosmix,5,isd_lite dwd_poi
+2022,12,18,2.6,ghcnd,-3.9,ghcnd,9.8,isd_lite,94,isd_lite,0.3,ghcnd,,,15.9,isd_lite,36.0,dwd_poi,1016.0,isd_lite,0,dwd_mosmix,6,isd_lite dwd_poi
+2022,12,19,12.3,ghcnd,6.5,ghcnd,13.3,ghcnd,93,isd_lite,7.9,ghcnd,,,27.2,isd_lite,55.0,dwd_poi,1006.4,isd_lite,0,dwd_mosmix,8,isd_lite
+2022,12,20,9.8,ghcnd,5.5,isd_lite,13.3,ghcnd,86,isd_lite,5.8,ghcnd,,,17.9,isd_lite,51.0,dwd_poi,1007.1,isd_lite,199,dwd_mosmix,4,isd_lite dwd_poi
+2022,12,21,8.2,ghcnd,4.3,ghcnd,12.2,ghcnd,90,isd_lite,0.3,ghcnd,,,11.7,isd_lite,30.0,dwd_poi,1006.2,isd_lite,81,dwd_mosmix,7,isd_lite
+2022,12,22,8.9,ghcnd,5.8,ghcnd,12.0,ghcnd,93,isd_lite,0.0,ghcnd,,,14.0,isd_lite,36.0,dwd_poi,1003.3,isd_lite,0,dwd_mosmix,8,isd_lite
+2022,12,23,9.7,ghcnd,7.8,ghcnd,13.9,ghcnd,89,isd_lite,0.3,ghcnd,,,16.3,isd_lite,53.0,dwd_poi,1002.6,isd_lite,69,dwd_mosmix,6,isd_lite dwd_poi
+2022,12,24,8.8,ghcnd,6.9,isd_lite,11.0,ghcnd,90,isd_lite,14.2,ghcnd,,,13.8,isd_lite,31.0,dwd_poi,1009.6,isd_lite,122,dwd_mosmix,4,isd_lite dwd_poi
+2022,12,25,10.2,ghcnd,8.9,ghcnd,11.6,isd_lite,89,isd_lite,2.0,ghcnd,,,14.7,isd_lite,32.0,dwd_poi,1007.8,isd_lite,18,dwd_mosmix,8,isd_lite
+2022,12,26,6.8,ghcnd,3.4,ghcnd,10.4,ghcnd,80,isd_lite,1.5,ghcnd,,,19.7,isd_lite,54.0,dwd_poi,1015.6,isd_lite,268,dwd_mosmix,2,dwd_poi isd_lite
+2022,12,27,6.9,ghcnd,1.9,ghcnd,10.8,isd_lite,88,isd_lite,0.0,ghcnd,,,18.7,isd_lite,57.0,dwd_poi,1019.3,isd_lite,19,dwd_mosmix,6,isd_lite dwd_poi
+2022,12,28,10.7,ghcnd,8.2,ghcnd,12.0,ghcnd,91,isd_lite,5.8,ghcnd,,,26.7,isd_lite,57.0,dwd_poi,1001.9,isd_lite,1,dwd_mosmix,8,isd_lite
+2022,12,29,8.5,ghcnd,5.8,isd_lite,11.7,ghcnd,76,isd_lite,4.1,ghcnd,,,26.8,isd_lite,58.0,dwd_poi,1000.9,isd_lite,163,dwd_mosmix,4,isd_lite dwd_poi
+2022,12,30,10.0,ghcnd,4.5,ghcnd,13.4,isd_lite,86,isd_lite,0.0,ghcnd,,,24.4,isd_lite,57.0,dwd_poi,997.1,isd_lite,2,dwd_mosmix,7,isd_lite dwd_poi
+2022,12,31,12.7,ghcnd,10.3,ghcnd,14.1,ghcnd,88,isd_lite,2.3,ghcnd,,,28.2,isd_lite,64.0,dwd_poi,999.4,isd_lite,1,dwd_mosmix,8,isd_lite
