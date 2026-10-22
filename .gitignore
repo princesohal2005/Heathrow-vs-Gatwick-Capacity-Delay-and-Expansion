@@ -9,3 +9,9 @@ outputs/tables/
 outputs/tmp_load/
 .ipynb_checkpoints/
 .DS_Store
+
+# dashboard: never commit the MySQL login
+.streamlit/secrets.toml
+dashboard/.streamlit/secrets.toml
+.venv/
+__pycache__/

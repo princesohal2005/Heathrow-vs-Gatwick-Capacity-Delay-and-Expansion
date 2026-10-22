@@ -1,0 +1,2 @@
+raw_flights,clean_flights,lhr_flights_opensky,lhr_avg_util_pct,lhr_avg_delay_min,lhr_pct_on_time,lhr_avg_extra_min
+30171797,17054381,284654,83.9,20.4,63.6,12.7

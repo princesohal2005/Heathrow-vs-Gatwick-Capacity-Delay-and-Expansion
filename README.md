@@ -4,6 +4,15 @@ An end-to-end big data project on 2022 UK aviation data. I cleaned **30.2 millio
 
 **Tools:** Python · pandas · MySQL · SQLAlchemy · scikit-learn · matplotlib · VADER
 
+## Interactive dashboard
+
+The [`dashboard/`](dashboard/) folder contains a Streamlit + Plotly web dashboard for the Heathrow-focused follow-up analysis: capacity against the 480,000-flight cap, delays, congestion, a benchmark against four European hubs, and an expansion simulator driven by a linear-regression model. It runs from small pre-aggregated CSV files in `dashboard/data/` (daily, hourly and monthly airport-level figures only), so no database is needed.
+
+```
+pip install -r dashboard/requirements.txt
+streamlit run dashboard/app.py
+```
+
 ## Key findings
 
 | | |
